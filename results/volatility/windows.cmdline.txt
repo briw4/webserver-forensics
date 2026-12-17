@@ -1,0 +1,46 @@
+Volatility 3 Framework 2.28.2
+
+PID	Process	Args
+
+4	System	-
+420	smss.exe	\SystemRoot\System32\smss.exe
+484	csrss.exe	C:\Windows\system32\csrss.exe ObjectDirectory=\Windows SharedSection=1024,12288,512 Windows=On SubSystemType=Windows ServerDll=basesrv,1 ServerDll=winsrv:UserServerDllInitialization,3 ServerDll=winsrv:ConServerDllInitialization,2 ProfileControl=Off MaxRequestThreads=16
+524	csrss.exe	C:\Windows\system32\csrss.exe ObjectDirectory=\Windows SharedSection=1024,12288,512 Windows=On SubSystemType=Windows ServerDll=basesrv,1 ServerDll=winsrv:UserServerDllInitialization,3 ServerDll=winsrv:ConServerDllInitialization,2 ProfileControl=Off MaxRequestThreads=16
+532	wininit.exe	wininit.exe
+560	winlogon.exe	winlogon.exe
+608	services.exe	C:\Windows\system32\services.exe
+620	lsass.exe	C:\Windows\system32\lsass.exe
+628	lsm.exe	C:\Windows\system32\lsm.exe
+792	svchost.exe	C:\Windows\system32\svchost.exe -k DcomLaunch
+836	VBoxService.exe	system32\VBoxService.exe
+892	svchost.exe	C:\Windows\system32\svchost.exe -k rpcss
+984	svchost.exe	C:\Windows\System32\svchost.exe -k LocalServiceNetworkRestricted
+1012	svchost.exe	C:\Windows\system32\svchost.exe -k GPSvcGroup
+1024	svchost.exe	C:\Windows\system32\svchost.exe -k netsvcs
+1040	SLsvc.exe	C:\Windows\system32\SLsvc.exe
+1108	svchost.exe	C:\Windows\system32\svchost.exe -k LocalService
+1176	svchost.exe	C:\Windows\System32\svchost.exe -k LocalSystemNetworkRestricted
+1204	svchost.exe	C:\Windows\system32\svchost.exe -k NetworkService
+1352	svchost.exe	C:\Windows\system32\svchost.exe -k LocalServiceNoNetwork
+1476	spoolsv.exe	C:\Windows\System32\spoolsv.exe
+1512	svchost.exe	C:\Windows\system32\svchost.exe -k apphost
+1556	svchost.exe	C:\Windows\system32\svchost.exe -k NetworkServiceNetworkRestricted
+1568	svchost.exe	C:\Windows\system32\svchost.exe -k regsvc
+1680	svchost.exe	C:\Windows\System32\svchost.exe -k WerSvcGroup
+1984	taskeng.exe	taskeng.exe {6CB08E8B-D510-4679-AE0A-1A733C326820}
+1444	taskeng.exe	taskeng.exe {D55A4A0C-25DD-4DA7-A8BE-1DCE417A0C4D}
+1688	dwm.exe	"C:\Windows\system32\Dwm.exe"
+816	explorer.exe	C:\Windows\Explorer.EXE
+1816	VBoxTray.exe	"C:\Windows\System32\VBoxTray.exe" 
+612	cmd.exe	"C:\Windows\System32\cmd.exe" 
+2424	svchost.exe	C:\Windows\System32\svchost.exe -k tapisrv
+2620	msdtc.exe	C:\Windows\System32\msdtc.exe
+2768	xampp-control.e	"C:\xampp\xampp-control.exe" 
+2796	httpd.exe	c:\xampp\apache\bin\httpd.exe
+2804	mysqld.exe	"c:\xampp\mysql\bin\mysqld.exe" --defaults-file="c:\xampp\mysql\bin\my.ini" --standalone
+2856	FileZillaServer	c:\xampp\filezillaftp\filezillaserver.exe -compat -start
+2880	httpd.exe	C:\xampp\apache\bin\httpd.exe -d C:/xampp/apache
+2516	wuauclt.exe	"C:\Windows\system32\wuauclt.exe"
+1972	cmd.exe	"C:\Windows\System32\cmd.exe" 
+3848	TrustedInstalle	C:\Windows\servicing\TrustedInstaller.exe
+2120	FTK Imager.exe	"\\Vboxsvr\101\FTK-Imager\FTK Imager.exe" 
