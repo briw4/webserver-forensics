@@ -32,6 +32,8 @@ The USN journal on disk only goes back to 2015-09-03 06:52, so it does not hold 
 
 ![The usn_ram.sh script](captures/03_script_usn_ram.png)
 
+The screenshot shows the first version of the script, with comments in French. The version in [scripts/usn_ram.sh](../scripts/usn_ram.sh) has no comments.
+
 ![sqlmap files and their MFT numbers](captures/04_usn_ram_resultat.png)
 
 ![Parent folder 42732: /xampp/htdocs](captures/05_ffind_parent.png)
