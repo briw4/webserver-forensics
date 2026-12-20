@@ -1,0 +1,697 @@
+Volatility 3 Framework 2.28.2
+
+Offset	Order	PID	Start	State	Type	Name	Display	Binary	Binary (Registry)	Dll
+
+0xe41888	28	1024	SERVICE_AUTO_START	SERVICE_RUNNING	SERVICE_WIN32_SHARE_PROCESS	BITS	Background Intelligent Transfer Service	C:\Windows\system32\svchost.exe -k netsvcs	%SystemRoot%\System32\svchost.exe -k netsvcs	%SystemRoot%\System32\qmgr.dll
+0xe41888	27	1352	SERVICE_AUTO_START	SERVICE_RUNNING	SERVICE_WIN32_SHARE_PROCESS	BFE	Base Filtering Engine	C:\Windows\system32\svchost.exe -k LocalServiceNoNetwork	%systemroot%\system32\svchost.exe -k LocalServiceNoNetwork	%SystemRoot%\System32\bfe.dll
+0xe417f0	26	N/A	SERVICE_SYSTEM_START	SERVICE_RUNNING	SERVICE_KERNEL_DRIVER	Beep	Beep	\Driver\Beep	-	-
+0xe41758	25	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	b06bdrv	Broadcom NetXtreme II VBD	N/A	\SystemRoot\system32\drivers\bxvbdx.sys	-
+0xe416b8	24	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_WIN32_SHARE_PROCESS	Audiosrv	Windows Audio	N/A	%SystemRoot%\System32\svchost.exe -k LocalServiceNetworkRestricted	%SystemRoot%\System32\Audiosrv.dll
+0xe41618	23	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_WIN32_SHARE_PROCESS	AudioEndpointBuilder	Windows Audio Endpoint Builder	N/A	%SystemRoot%\System32\svchost.exe -k LocalSystemNetworkRestricted	%SystemRoot%\System32\Audiosrv.dll
+0xe41560	22	N/A	SERVICE_BOOT_START	SERVICE_RUNNING	SERVICE_KERNEL_DRIVER	atapi	IDE Channel	\Driver\atapi	system32\drivers\atapi.sys	-
+0xe414c8	21	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	AsyncMac	RAS Asynchronous Media Driver	N/A	system32\DRIVERS\asyncmac.sys	-
+0xe41428	20	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	arcsas	arcsas	N/A	\SystemRoot\system32\drivers\arcsas.sys	-
+0xe41388	19	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	arc	arc	N/A	\SystemRoot\system32\drivers\arc.sys	-
+0xe412f0	18	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_WIN32_SHARE_PROCESS	AppMgmt	Application Management	N/A	%SystemRoot%\system32\svchost.exe -k netsvcs	%SystemRoot%\System32\appmgmts.dll
+0xe41250	17	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_WIN32_SHARE_PROCESS	Appinfo	Application Information	N/A	%SystemRoot%\system32\svchost.exe -k netsvcs	%SystemRoot%\System32\appinfo.dll
+0xe411b0	16	1512	SERVICE_AUTO_START	SERVICE_RUNNING	SERVICE_WIN32_SHARE_PROCESS	AppHostSvc	Application Host Helper Service	C:\Windows\system32\svchost.exe -k apphost	%windir%\system32\svchost.exe -k apphost	%windir%\system32\inetsrv\apphostsvc.dll
+0xe41108	15	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	AmdK8	AMD K8 Processor Driver	N/A	\SystemRoot\system32\drivers\amdk8.sys	-
+0xe41070	14	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	AmdK7	AMD K7 Processor Driver	N/A	\SystemRoot\system32\drivers\amdk7.sys	-
+0xe40fd8	13	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	amdide	amdide	N/A	\SystemRoot\system32\drivers\amdide.sys	-
+0xe40f38	12	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	amdagp	AMD AGP Bus Filter Driver	N/A	\SystemRoot\system32\drivers\amdagp.sys	-
+0xe40e98	11	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	aliide	aliide	N/A	\SystemRoot\system32\drivers\aliide.sys	-
+0xe40df8	10	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_WIN32_OWN_PROCESS	ALG	Application Layer Gateway Service	N/A	%SystemRoot%\System32\alg.exe	-
+0xe40d60	9	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	aic78xx	aic78xx	N/A	\SystemRoot\system32\drivers\djsvs.sys	-
+0xe40cc0	8	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	agp440	Intel AGP Bus Filter	N/A	\SystemRoot\system32\drivers\agp440.sys	-
+0xe40c20	7	N/A	SERVICE_SYSTEM_START	SERVICE_RUNNING	SERVICE_KERNEL_DRIVER	AFD	Ancilliary Function Driver for Winsock	\Driver\AFD	\SystemRoot\system32\drivers\afd.sys	-
+0xe40b88	6	1024	SERVICE_AUTO_START	SERVICE_RUNNING	SERVICE_WIN32_SHARE_PROCESS	AeLookupSvc	Application Experience	C:\Windows\system32\svchost.exe -k netsvcs	%systemroot%\system32\svchost.exe -k netsvcs	%SystemRoot%\System32\aelupsvc.dll
+0xe40ae0	5	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	adpu320	adpu320	N/A	\SystemRoot\system32\drivers\adpu320.sys	-
+0xe40a40	4	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	adpu160m	adpu160m	N/A	\SystemRoot\system32\drivers\adpu160m.sys	-
+0xe409a0	3	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	adpahci	adpahci	N/A	\SystemRoot\system32\drivers\adpahci.sys	-
+0xe40900	2	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	adp94xx	adp94xx	N/A	\SystemRoot\system32\drivers\adp94xx.sys	-
+0xe40860	1	N/A	SERVICE_BOOT_START	SERVICE_RUNNING	SERVICE_KERNEL_DRIVER	ACPI	Microsoft ACPI Driver	\Driver\ACPI	system32\drivers\acpi.sys	-
+0xe417f0	27	1352	SERVICE_AUTO_START	SERVICE_RUNNING	SERVICE_WIN32_SHARE_PROCESS	BFE	Base Filtering Engine	C:\Windows\system32\svchost.exe -k LocalServiceNoNetwork	%systemroot%\system32\svchost.exe -k LocalServiceNoNetwork	%SystemRoot%\System32\bfe.dll
+0xe417f0	26	N/A	SERVICE_SYSTEM_START	SERVICE_RUNNING	SERVICE_KERNEL_DRIVER	Beep	Beep	\Driver\Beep	-	-
+0xe41758	25	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	b06bdrv	Broadcom NetXtreme II VBD	N/A	\SystemRoot\system32\drivers\bxvbdx.sys	-
+0xe416b8	24	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_WIN32_SHARE_PROCESS	Audiosrv	Windows Audio	N/A	%SystemRoot%\System32\svchost.exe -k LocalServiceNetworkRestricted	%SystemRoot%\System32\Audiosrv.dll
+0xe41618	23	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_WIN32_SHARE_PROCESS	AudioEndpointBuilder	Windows Audio Endpoint Builder	N/A	%SystemRoot%\System32\svchost.exe -k LocalSystemNetworkRestricted	%SystemRoot%\System32\Audiosrv.dll
+0xe41560	22	N/A	SERVICE_BOOT_START	SERVICE_RUNNING	SERVICE_KERNEL_DRIVER	atapi	IDE Channel	\Driver\atapi	system32\drivers\atapi.sys	-
+0xe414c8	21	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	AsyncMac	RAS Asynchronous Media Driver	N/A	system32\DRIVERS\asyncmac.sys	-
+0xe41428	20	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	arcsas	arcsas	N/A	\SystemRoot\system32\drivers\arcsas.sys	-
+0xe41388	19	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	arc	arc	N/A	\SystemRoot\system32\drivers\arc.sys	-
+0xe412f0	18	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_WIN32_SHARE_PROCESS	AppMgmt	Application Management	N/A	%SystemRoot%\system32\svchost.exe -k netsvcs	%SystemRoot%\System32\appmgmts.dll
+0xe41250	17	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_WIN32_SHARE_PROCESS	Appinfo	Application Information	N/A	%SystemRoot%\system32\svchost.exe -k netsvcs	%SystemRoot%\System32\appinfo.dll
+0xe54b80	245	1108	SERVICE_DEMAND_START	SERVICE_RUNNING	SERVICE_WIN32_SHARE_PROCESS	SstpSvc	Secure Socket Tunneling Protocol Service	C:\Windows\system32\svchost.exe -k LocalService	%SystemRoot%\system32\svchost.exe -k LocalService	%SystemRoot%\system32\sstpsvc.dll
+0xe54b80	244	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_WIN32_SHARE_PROCESS	SSDPSRV	SSDP Discovery	N/A	%SystemRoot%\system32\svchost.exe -k LocalService	%SystemRoot%\System32\ssdpsrv.dll
+0xe54ae0	243	N/A	SERVICE_DEMAND_START	SERVICE_RUNNING	SERVICE_FILE_SYSTEM_DRIVER	srvnet	srvnet	\FileSystem\srvnet	System32\DRIVERS\srvnet.sys	-
+0xe54a40	242	N/A	SERVICE_DEMAND_START	SERVICE_RUNNING	SERVICE_FILE_SYSTEM_DRIVER	srv2	srv2	\FileSystem\srv2	System32\DRIVERS\srv2.sys	-
+0xe50750	241	N/A	SERVICE_DEMAND_START	SERVICE_RUNNING	SERVICE_FILE_SYSTEM_DRIVER	srv	srv	\FileSystem\srv	System32\DRIVERS\srv.sys	-
+0xe506b8	240	1476	SERVICE_AUTO_START	SERVICE_RUNNING	SERVICE_WIN32_OWN_PROCESS|SERVICE_INTERACTIVE_PROCESS	Spooler	Print Spooler	C:\Windows\System32\spoolsv.exe	%SystemRoot%\System32\spoolsv.exe	-
+0xe549a0	239	N/A	SERVICE_BOOT_START	SERVICE_RUNNING	SERVICE_KERNEL_DRIVER	spldr	Security Processor Loader Driver	\Driver\spldr	-	-
+0xe50620	238	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_WIN32_OWN_PROCESS	SNMPTRAP	SNMP Trap	N/A	%SystemRoot%\System32\snmptrap.exe	-
+0xe54900	237	N/A	SERVICE_SYSTEM_START	SERVICE_RUNNING	SERVICE_KERNEL_DRIVER	Smb	Message-oriented TCP/IP and TCP/IPv6 Protocol (SMB session)	\Driver\Smb	system32\DRIVERS\smb.sys	-
+0xe50588	236	1108	SERVICE_DEMAND_START	SERVICE_RUNNING	SERVICE_WIN32_SHARE_PROCESS	SLUINotify	SL UI Notification Service	C:\Windows\system32\svchost.exe -k LocalService	%SystemRoot%\system32\svchost.exe -k LocalService	%SystemRoot%\system32\SLUINotify.dll
+0xe559b0	235	1040	SERVICE_AUTO_START	SERVICE_RUNNING	SERVICE_WIN32_OWN_PROCESS	slsvc	Software Licensing	C:\Windows\system32\SLsvc.exe	%SystemRoot%\system32\SLsvc.exe	-
+0xe504f0	234	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	SiSRaid4	SiSRaid4	N/A	\SystemRoot\system32\drivers\sisraid4.sys	-
+0xe54860	233	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	SiSRaid2	SiSRaid2	N/A	\SystemRoot\system32\drivers\sisraid2.sys	-
+0xe547c0	232	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	sisagp	SIS AGP Bus Filter	N/A	\SystemRoot\system32\drivers\sisagp.sys	-
+0xe54720	231	1024	SERVICE_AUTO_START	SERVICE_RUNNING	SERVICE_WIN32_SHARE_PROCESS	ShellHWDetection	Shell Hardware Detection	C:\Windows\system32\svchost.exe -k netsvcs	%SystemRoot%\System32\svchost.exe -k netsvcs	%SystemRoot%\System32\shsvcs.dll
+0xe55900	230	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_WIN32_SHARE_PROCESS	SharedAccess	Internet Connection Sharing (ICS)	N/A	%SystemRoot%\System32\svchost.exe -k netsvcs	%SystemRoot%\System32\ipnathlp.dll
+0xe55858	229	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	sfloppy	High-Capacity Floppy Disk Drive	N/A	\SystemRoot\system32\drivers\sfloppy.sys	-
+0xe54680	228	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	sffp_sd	SFF Storage Protocol Driver for SDBus	N/A	\SystemRoot\system32\drivers\sffp_sd.sys	-
+0xe545e0	227	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	sffp_mmc	SFF Storage Protocol Driver for MMC	N/A	\SystemRoot\system32\drivers\sffp_mmc.sys	-
+0xe54540	226	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	sffdisk	SFF Storage Class Driver	N/A	\SystemRoot\system32\drivers\sffdisk.sys	-
+0xe544a0	225	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_WIN32_SHARE_PROCESS	SessionEnv	Terminal Services Configuration	N/A	%SystemRoot%\System32\svchost.exe -k netsvcs	-
+0xe557b0	224	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	sermouse	Serial Mouse Driver	N/A	\SystemRoot\system32\drivers\sermouse.sys	-
+0xe54400	223	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	Serial	Serial Port Driver	N/A	\SystemRoot\system32\drivers\serial.sys	-
+0xe54360	222	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	Serenum	Serenum Filter Driver	N/A	\SystemRoot\system32\drivers\serenum.sys	-
+0xe542c0	221	1024	SERVICE_AUTO_START	SERVICE_RUNNING	SERVICE_WIN32_SHARE_PROCESS	SENS	System Event Notification Service	C:\Windows\system32\svchost.exe -k netsvcs	%SystemRoot%\system32\svchost.exe -k netsvcs	%SystemRoot%\System32\sens.dll
+0xe50458	220	1024	SERVICE_AUTO_START	SERVICE_RUNNING	SERVICE_WIN32_SHARE_PROCESS	seclogon	Secondary Logon	C:\Windows\system32\svchost.exe -k netsvcs	%windir%\system32\svchost.exe -k netsvcs	%windir%\system32\seclogon.dll
+0xe54220	219	N/A	SERVICE_AUTO_START	SERVICE_RUNNING	SERVICE_KERNEL_DRIVER	secdrv	Security Driver	\Driver\secdrv	-	-
+0xe54180	218	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_WIN32_SHARE_PROCESS	SCPolicySvc	Smart Card Removal Policy	N/A	%SystemRoot%\system32\svchost.exe -k netsvcs	%SystemRoot%\System32\certprop.dll
+0xe55708	217	1024	SERVICE_AUTO_START	SERVICE_RUNNING	SERVICE_WIN32_SHARE_PROCESS	Schedule	Task Scheduler	C:\Windows\system32\svchost.exe -k netsvcs	%systemroot%\system32\svchost.exe -k netsvcs	%systemroot%\system32\schedsvc.dll
+0xe540e0	216	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_WIN32_SHARE_PROCESS	SCardSvr	Smart Card	N/A	%SystemRoot%\system32\svchost.exe -k LocalService	%SystemRoot%\System32\SCardSvr.dll
+0xe54040	215	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	sbp2port	SBP-2 Transport/Protocol Bus Driver	N/A	\SystemRoot\system32\drivers\sbp2port.sys	-
+0xe53fa0	214	620	SERVICE_AUTO_START	SERVICE_RUNNING	SERVICE_WIN32_SHARE_PROCESS	SamSs	Security Accounts Manager	C:\Windows\system32\lsass.exe	%SystemRoot%\system32\lsass.exe	-
+0xe503c0	213	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_WIN32_SHARE_PROCESS	sacsvr	Special Administration Console Helper	N/A	%SystemRoot%\System32\svchost.exe -k netsvcs	%SystemRoot%\system32\sacsvr.dll
+0xe53f00	212	N/A	SERVICE_BOOT_START	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	sacdrv	sacdrv	N/A	system32\DRIVERS\sacdrv.sys	-
+0xe53e60	211	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	s3cap	Microsoft Emulated S3 Device Cap Driver	N/A	\SystemRoot\system32\drivers\s3cap.sys	-
+0xe50328	210	N/A	SERVICE_AUTO_START	SERVICE_RUNNING	SERVICE_KERNEL_DRIVER	rspndr	Link-Layer Topology Discovery Responder	\Driver\rspndr	system32\DRIVERS\rspndr.sys	-
+0xe53dc0	209	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_WIN32_SHARE_PROCESS	RSoPProv	Resultant Set of Policy Provider	N/A	%SystemRoot%\system32\RSoPProv.exe	-
+0xe53d20	208	892	SERVICE_AUTO_START	SERVICE_RUNNING	SERVICE_WIN32_SHARE_PROCESS	RpcSs	Remote Procedure Call (RPC)	C:\Windows\system32\svchost.exe -k rpcss	%SystemRoot%\system32\svchost.exe -k rpcss	%SystemRoot%\system32\rpcss.dll
+0xe50290	207	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_WIN32_OWN_PROCESS	RpcLocator	Remote Procedure Call (RPC) Locator	N/A	%SystemRoot%\system32\locator.exe	-
+0xe55660	206	1568	SERVICE_AUTO_START	SERVICE_RUNNING	SERVICE_WIN32_SHARE_PROCESS	RemoteRegistry	Remote Registry	C:\Windows\system32\svchost.exe -k regsvc	%SystemRoot%\system32\svchost.exe -k regsvc	%SystemRoot%\system32\regsvc.dll
+0xe555b0	205	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_WIN32_SHARE_PROCESS	RemoteAccess	Routing and Remote Access	N/A	%SystemRoot%\System32\svchost.exe -k netsvcs	-
+0xe55508	204	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	RDPWD	RDP Winstation Driver	N/A	-	-
+0xe501f8	203	N/A	SERVICE_SYSTEM_START	SERVICE_RUNNING	SERVICE_KERNEL_DRIVER	RDPENCDD	RDP Encoder Mirror Driver	\Driver\RDPENCDD	system32\drivers\rdpencdd.sys	-
+0xe53c80	202	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	rdpdr	Terminal Server Device Redirector Driver	N/A	system32\DRIVERS\rdpdr.sys	-
+0xe50160	201	N/A	SERVICE_SYSTEM_START	SERVICE_RUNNING	SERVICE_KERNEL_DRIVER	RDPCDD	RDPCDD	\Driver\RDPCDD	System32\DRIVERS\RDPCDD.sys	-
+0xe53be0	200	N/A	SERVICE_SYSTEM_START	SERVICE_RUNNING	SERVICE_FILE_SYSTEM_DRIVER	rdbss	Redirected Buffering Sub Sysytem	\FileSystem\rdbss	system32\DRIVERS\rdbss.sys	-
+0xe500c8	199	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	RasSstp	WAN Miniport (SSTP)	N/A	system32\DRIVERS\rassstp.sys	-
+0xe53b40	198	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	RasPppoe	Remote Access PPPOE Driver	N/A	system32\DRIVERS\raspppoe.sys	-
+0xe53aa0	197	1024	SERVICE_DEMAND_START	SERVICE_RUNNING	SERVICE_WIN32_SHARE_PROCESS	RasMan	Remote Access Connection Manager	C:\Windows\system32\svchost.exe -k netsvcs	%SystemRoot%\System32\svchost.exe -k netsvcs	%SystemRoot%\System32\rasmans.dll
+0xe53a00	196	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	Rasl2tp	WAN Miniport (L2TP)	N/A	system32\DRIVERS\rasl2tp.sys	-
+0xe53960	195	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_WIN32_SHARE_PROCESS	RasAuto	Remote Access Auto Connection Manager	N/A	%SystemRoot%\System32\svchost.exe -k netsvcs	%SystemRoot%\System32\rasauto.dll
+0xe538c0	194	N/A	SERVICE_SYSTEM_START	SERVICE_RUNNING	SERVICE_KERNEL_DRIVER	RasAcd	Remote Access Auto Connection Driver	\Driver\RasAcd	System32\DRIVERS\rasacd.sys	-
+0xe53820	193	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	ql40xx	QLogic iSCSI Miniport Driver	N/A	\SystemRoot\system32\drivers\ql40xx.sys	-
+0xe53780	192	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	ql2300	QLogic Fibre Channel Miniport Driver	N/A	\SystemRoot\system32\drivers\ql2300.sys	-
+0xe536e0	191	N/A	SERVICE_SYSTEM_START	SERVICE_RUNNING	SERVICE_KERNEL_DRIVER	PSched	QoS Packet Scheduler	\Driver\PSched	system32\DRIVERS\pacer.sys	-
+0xe53640	190	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_WIN32_SHARE_PROCESS	ProtectedStorage	Protected Storage	N/A	%SystemRoot%\system32\lsass.exe	-
+0xe55458	189	1024	SERVICE_AUTO_START	SERVICE_RUNNING	SERVICE_WIN32_SHARE_PROCESS	ProfSvc	User Profile Service	C:\Windows\system32\svchost.exe -k netsvcs	%systemroot%\system32\svchost.exe -k netsvcs	%systemroot%\system32\profsvc.dll
+0xe535a0	188	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	Processor	Processor Driver	N/A	\SystemRoot\system32\drivers\processr.sys	-
+0xe53500	187	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	PptpMiniport	WAN Miniport (PPTP)	N/A	system32\DRIVERS\raspptp.sys	-
+0xe553b0	186	1556	SERVICE_AUTO_START	SERVICE_RUNNING	SERVICE_WIN32_SHARE_PROCESS	PolicyAgent	IPsec Policy Agent	C:\Windows\system32\svchost.exe -k NetworkServiceNetworkRestricted	%SystemRoot%\system32\svchost.exe -k NetworkServiceNetworkRestricted	%SystemRoot%\System32\ipsecsvc.dll
+0xe55308	185	792	SERVICE_AUTO_START	SERVICE_RUNNING	SERVICE_WIN32_SHARE_PROCESS	PlugPlay	Plug and Play	C:\Windows\system32\svchost.exe -k DcomLaunch	%SystemRoot%\system32\svchost.exe -k DcomLaunch	%SystemRoot%\system32\umpnpmgr.dll
+0xe53460	184	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_WIN32_SHARE_PROCESS	pla	Performance Logs & Alerts	N/A	%SystemRoot%\System32\svchost.exe -k LocalServiceNoNetwork	%systemroot%\system32\pla.dll
+0xe50030	183	N/A	SERVICE_AUTO_START	SERVICE_RUNNING	SERVICE_KERNEL_DRIVER	PEAUTH	PEAUTH	\Driver\PEAUTH	system32\drivers\peauth.sys	-
+0xe533c0	182	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	pcmcia	pcmcia	N/A	\SystemRoot\system32\drivers\pcmcia.sys	-
+0xe53320	181	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	pciide	pciide	N/A	\SystemRoot\system32\drivers\pciide.sys	-
+0xe53058	180	N/A	SERVICE_BOOT_START	SERVICE_RUNNING	SERVICE_KERNEL_DRIVER	pci	PCI Bus Driver	\Driver\pci	system32\drivers\pci.sys	-
+0xe4ff98	179	N/A	SERVICE_AUTO_START	SERVICE_RUNNING	SERVICE_KERNEL_DRIVER	Parvdm	Parvdm	\Driver\Parvdm	system32\DRIVERS\parvdm.sys	-
+0xe52fb8	178	N/A	SERVICE_BOOT_START	SERVICE_RUNNING	SERVICE_KERNEL_DRIVER	partmgr	Partition Manager	\Driver\partmgr	System32\drivers\partmgr.sys	-
+0xe52f18	177	N/A	SERVICE_DEMAND_START	SERVICE_RUNNING	SERVICE_KERNEL_DRIVER	Parport	Parallel port driver	\Driver\Parport	system32\DRIVERS\parport.sys	-
+0xe52e78	176	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	ohci1394	NEC FireWarden OHCI Compliant IEEE 1394 Host Controller	N/A	\SystemRoot\system32\drivers\ohci1394.sys	-
+0xe52dd8	175	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	nv_agp	NVIDIA nForce AGP Bus Filter	N/A	\SystemRoot\system32\drivers\nv_agp.sys	-
+0xe52d38	174	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	nvstor	nvstor	N/A	\SystemRoot\system32\drivers\nvstor.sys	-
+0xe52c98	173	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	nvraid	NVIDIA nForce RAID Driver   	N/A	\SystemRoot\system32\drivers\nvraid.sys	-
+0xe52bf8	172	N/A	SERVICE_SYSTEM_START	SERVICE_RUNNING	SERVICE_KERNEL_DRIVER	Null	Null	\Driver\Null	-	-
+0xe4ff00	171	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	ntrigdigi	N-trig HID Tablet Driver	N/A	\SystemRoot\system32\drivers\ntrigdigi.sys	-
+0xe52b58	170	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_FILE_SYSTEM_DRIVER	Ntfs	Ntfs	N/A	-	-
+0xe4fe68	169	N/A	SERVICE_SYSTEM_START	SERVICE_RUNNING	SERVICE_KERNEL_DRIVER	nsiproxy	NSI proxy service	\Driver\nsiproxy	system32\drivers\nsiproxy.sys	-
+0xe52ab8	168	1108	SERVICE_AUTO_START	SERVICE_RUNNING	SERVICE_WIN32_SHARE_PROCESS	nsi	Network Store Interface Service	C:\Windows\system32\svchost.exe -k LocalService	%systemroot%\system32\svchost.exe -k LocalService	%systemroot%\system32\nsisvc.dll
+0xe4fdd0	167	N/A	SERVICE_SYSTEM_START	SERVICE_RUNNING	SERVICE_FILE_SYSTEM_DRIVER	Npfs	Npfs	\FileSystem\Npfs	-	-
+0xe4fd38	166	1204	SERVICE_AUTO_START	SERVICE_RUNNING	SERVICE_WIN32_SHARE_PROCESS	NlaSvc	Network Location Awareness	C:\Windows\system32\svchost.exe -k NetworkService	%SystemRoot%\System32\svchost.exe -k NetworkService	%SystemRoot%\System32\nlasvc.dll
+0xe52a18	165	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	nfrd960	nfrd960	N/A	\SystemRoot\system32\drivers\nfrd960.sys	-
+0xe52978	164	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_WIN32_SHARE_PROCESS	NetTcpPortSharing	Net.Tcp Port Sharing Service	N/A	"%systemroot%\Microsoft.NET\Framework\v3.0\Windows Communication Foundation\SMSvcHost.exe"	-
+0xe53258	163	1108	SERVICE_AUTO_START	SERVICE_RUNNING	SERVICE_WIN32_SHARE_PROCESS	netprofm	Network List Service	C:\Windows\system32\svchost.exe -k LocalService	%SystemRoot%\System32\svchost.exe -k LocalService	%SystemRoot%\System32\netprofm.dll
+0xe528d8	162	1176	SERVICE_DEMAND_START	SERVICE_RUNNING	SERVICE_WIN32_SHARE_PROCESS	Netman	Network Connections	C:\Windows\System32\svchost.exe -k LocalSystemNetworkRestricted	%SystemRoot%\System32\svchost.exe -k LocalSystemNetworkRestricted	%SystemRoot%\System32\netman.dll
+0xe52838	161	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_WIN32_SHARE_PROCESS	Netlogon	Netlogon	N/A	%systemroot%\system32\lsass.exe	-
+0xe52798	160	N/A	SERVICE_SYSTEM_START	SERVICE_RUNNING	SERVICE_KERNEL_DRIVER	NetBT	NetBT	\Driver\NetBT	System32\DRIVERS\netbt.sys	-
+0xe4fca0	159	N/A	SERVICE_SYSTEM_START	SERVICE_RUNNING	SERVICE_FILE_SYSTEM_DRIVER	NetBIOS	NetBIOS Interface	\FileSystem\NetBIOS	system32\DRIVERS\netbios.sys	-
+0xe526f8	158	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	NDProxy	NDIS Proxy	N/A	-	-
+0xe52658	157	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	NdisWan	Remote Access NDIS WAN Driver	N/A	system32\DRIVERS\ndiswan.sys	-
+0xe525b8	156	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	Ndisuio	NDIS Usermode I/O Protocol	N/A	system32\DRIVERS\ndisuio.sys	-
+0xe52518	155	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	NdisTapi	Remote Access NDIS TAPI Driver	N/A	system32\DRIVERS\ndistapi.sys	-
+0xe52478	154	N/A	SERVICE_BOOT_START	SERVICE_RUNNING	SERVICE_KERNEL_DRIVER	NDIS	NDIS System Driver	\Driver\NDIS	system32\drivers\ndis.sys	-
+0xe4fc08	153	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_WIN32_SHARE_PROCESS	napagent	Network Access Protection Agent	N/A	%SystemRoot%\System32\svchost.exe -k NetworkService	-
+0xe523d8	152	N/A	SERVICE_BOOT_START	SERVICE_RUNNING	SERVICE_FILE_SYSTEM_DRIVER	Mup	Mup	\FileSystem\Mup	System32\Drivers\mup.sys	-
+0xe4fb70	151	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	MSTEE	Microsoft Streaming Tee/Sink-to-Sink Converter	N/A	system32\drivers\MSTEE.sys	-
+0xe4fad8	150	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	mssmbios	Microsoft System Management BIOS Driver	N/A	system32\DRIVERS\mssmbios.sys	-
+0xe52338	149	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	MsRPC	MsRPC	N/A	-	-
+0xe4fa40	148	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	MSPQM	Microsoft Streaming Quality Manager Proxy	N/A	system32\drivers\MSPQM.sys	-
+0xe4f9a8	147	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	MSPCLOCK	Microsoft Streaming Clock Proxy	N/A	system32\drivers\MSPCLOCK.sys	-
+0xe52298	146	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	MSKSSRV	Microsoft Streaming Service Proxy	N/A	system32\drivers\MSKSSRV.sys	-
+0xe521f8	145	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_WIN32_OWN_PROCESS	msiserver	Windows Installer	N/A	%systemroot%\system32\msiexec /V	-
+0xe52158	144	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_WIN32_SHARE_PROCESS	MSiSCSI	Microsoft iSCSI Initiator Service	N/A	%systemroot%\system32\svchost.exe -k netsvcs	%systemroot%\system32\iscsiexe.dll
+0xe520b8	143	N/A	SERVICE_BOOT_START	SERVICE_RUNNING	SERVICE_KERNEL_DRIVER	msisadrv	ISA/EISA Class Driver	\Driver\msisadrv	system32\drivers\msisadrv.sys	-
+0xe52018	142	N/A	SERVICE_SYSTEM_START	SERVICE_RUNNING	SERVICE_FILE_SYSTEM_DRIVER	Msfs	Msfs	\FileSystem\Msfs	-	-
+0xe4f910	141	2620	SERVICE_AUTO_START	SERVICE_RUNNING	SERVICE_WIN32_OWN_PROCESS	MSDTC	Distributed Transaction Coordinator	C:\Windows\System32\msdtc.exe	%SystemRoot%\System32\msdtc.exe	-
+0xe4f878	140	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	msdsm	Microsoft Multi-Path Device Specific Module	N/A	\SystemRoot\system32\drivers\msdsm.sys	-
+0xe4f7e0	139	N/A	SERVICE_BOOT_START	SERVICE_RUNNING	SERVICE_KERNEL_DRIVER	msahci	msahci	\Driver\msahci	system32\drivers\msahci.sys	-
+0xe51f78	138	N/A	SERVICE_DEMAND_START	SERVICE_RUNNING	SERVICE_FILE_SYSTEM_DRIVER	mrxsmb20	SMB 2.0 MiniRedirector	\FileSystem\mrxsmb20	system32\DRIVERS\mrxsmb20.sys	-
+0xe51ed8	137	N/A	SERVICE_DEMAND_START	SERVICE_RUNNING	SERVICE_FILE_SYSTEM_DRIVER	mrxsmb10	SMB 1.x MiniRedirector	\FileSystem\mrxsmb10	system32\DRIVERS\mrxsmb10.sys	-
+0xe51e38	136	N/A	SERVICE_DEMAND_START	SERVICE_RUNNING	SERVICE_FILE_SYSTEM_DRIVER	mrxsmb	SMB MiniRedirector Wrapper and Engine	\FileSystem\mrxsmb	system32\DRIVERS\mrxsmb.sys	-
+0xe51d98	135	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	Mraid35x	Mraid35x	N/A	\SystemRoot\system32\drivers\mraid35x.sys	-
+0xe51cf8	134	1352	SERVICE_AUTO_START	SERVICE_RUNNING	SERVICE_WIN32_SHARE_PROCESS	MpsSvc	Windows Firewall	C:\Windows\system32\svchost.exe -k LocalServiceNoNetwork	%SystemRoot%\system32\svchost.exe -k LocalServiceNoNetwork	%SystemRoot%\system32\mpssvc.dll
+0xe51c58	133	N/A	SERVICE_DEMAND_START	SERVICE_RUNNING	SERVICE_KERNEL_DRIVER	mpsdrv	Windows Firewall Authorization Driver	\Driver\mpsdrv	System32\drivers\mpsdrv.sys	-
+0xe51bb8	132	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	mpio	Microsoft Multi-Path Bus Driver	N/A	\SystemRoot\system32\drivers\mpio.sys	-
+0xe4f748	131	N/A	SERVICE_BOOT_START	SERVICE_RUNNING	SERVICE_KERNEL_DRIVER	mountmgr	Mount Point Manager	\Driver\mountmgr	System32\drivers\mountmgr.sys	-
+0xe51b18	130	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	mouhid	Mouse HID Driver	N/A	system32\DRIVERS\mouhid.sys	-
+0xe51a78	129	N/A	SERVICE_SYSTEM_START	SERVICE_RUNNING	SERVICE_KERNEL_DRIVER	mouclass	Mouse Class Driver	\Driver\mouclass	system32\DRIVERS\mouclass.sys	-
+0xe519d8	128	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	monitor	Microsoft Monitor Class Function Driver Service	N/A	system32\DRIVERS\monitor.sys	-
+0xe51938	127	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	Modem	Modem	N/A	system32\drivers\modem.sys	-
+0xe4f6b0	126	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_WIN32_SHARE_PROCESS	MMCSS	Multimedia Class Scheduler	N/A	%SystemRoot%\system32\svchost.exe -k netsvcs	%SystemRoot%\system32\mmcss.dll
+0xe4f618	125	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	MegaSR	MegaSR	N/A	\SystemRoot\system32\drivers\megasr.sys	-
+0xe51898	124	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	megasas	megasas	N/A	\SystemRoot\system32\drivers\megasas.sys	-
+0xe517f8	123	N/A	SERVICE_AUTO_START	SERVICE_RUNNING	SERVICE_FILE_SYSTEM_DRIVER	luafv	UAC File Virtualization	\FileSystem\luafv	\SystemRoot\system32\drivers\luafv.sys	-
+0xe4f580	122	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	LSI_SCSI	LSI_SCSI	N/A	\SystemRoot\system32\drivers\lsi_scsi.sys	-
+0xe51758	121	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	LSI_SAS	LSI_SAS	N/A	\SystemRoot\system32\drivers\lsi_sas.sys	-
+0xe516b8	120	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	LSI_FC	LSI_FC	N/A	\SystemRoot\system32\drivers\lsi_fc.sys	-
+0xe51618	119	984	SERVICE_AUTO_START	SERVICE_RUNNING	SERVICE_WIN32_SHARE_PROCESS	lmhosts	TCP/IP NetBIOS Helper	C:\Windows\System32\svchost.exe -k LocalServiceNetworkRestricted	%SystemRoot%\system32\svchost.exe -k LocalServiceNetworkRestricted	%SystemRoot%\System32\lmhsvc.dll
+0xe51578	118	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_WIN32_SHARE_PROCESS	lltdsvc	Link-Layer Topology Discovery Mapper	N/A	%SystemRoot%\System32\svchost.exe -k LocalService	%SystemRoot%\System32\lltdsvc.dll
+0xe514d8	117	N/A	SERVICE_AUTO_START	SERVICE_RUNNING	SERVICE_KERNEL_DRIVER	lltdio	Link-Layer Topology Discovery Mapper I/O Driver	\Driver\lltdio	system32\DRIVERS\lltdio.sys	-
+0xe51438	116	1108	SERVICE_AUTO_START	SERVICE_RUNNING	SERVICE_WIN32_SHARE_PROCESS	LanmanWorkstation	Workstation	C:\Windows\system32\svchost.exe -k LocalService	%SystemRoot%\System32\svchost.exe -k LocalService	%SystemRoot%\System32\wkssvc.dll
+0xe531a8	115	1024	SERVICE_AUTO_START	SERVICE_RUNNING	SERVICE_WIN32_SHARE_PROCESS	LanmanServer	Server	C:\Windows\system32\svchost.exe -k netsvcs	%SystemRoot%\system32\svchost.exe -k netsvcs	%SystemRoot%\system32\srvsvc.dll
+0xe53100	114	1204	SERVICE_AUTO_START	SERVICE_RUNNING	SERVICE_WIN32_SHARE_PROCESS	KtmRm	KtmRm for Distributed Transaction Coordinator	C:\Windows\system32\svchost.exe -k NetworkService	%SystemRoot%\System32\svchost.exe -k NetworkService	%systemroot%\system32\msdtckrm.dll
+0xe4f4e8	113	N/A	SERVICE_BOOT_START	SERVICE_RUNNING	SERVICE_KERNEL_DRIVER	KSecDD	KSecDD	\Driver\KSecDD	System32\Drivers\ksecdd.sys	-
+0xe51398	112	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_WIN32_SHARE_PROCESS	KeyIso	CNG Key Isolation	N/A	%SystemRoot%\system32\lsass.exe	-
+0xe512f8	111	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	kbdhid	Keyboard HID Driver	N/A	\SystemRoot\system32\drivers\kbdhid.sys	-
+0xe51258	110	N/A	SERVICE_SYSTEM_START	SERVICE_RUNNING	SERVICE_KERNEL_DRIVER	kbdclass	Keyboard Class Driver	\Driver\kbdclass	system32\DRIVERS\kbdclass.sys	-
+0xe511b8	109	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	iteraid	ITERAID_Service_Install	N/A	\SystemRoot\system32\drivers\iteraid.sys	-
+0xe51118	108	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	iteatapi	ITEATAPI_Service_Install	N/A	\SystemRoot\system32\drivers\iteatapi.sys	-
+0xe4e2b0	107	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	iScsiPrt	iScsiPort Driver	N/A	system32\DRIVERS\msiscsi.sys	-
+0xe4e210	106	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	isapnp	PnP ISA/EISA Bus Driver	N/A	\SystemRoot\system32\drivers\isapnp.sys	-
+0xe4e170	105	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	IRENUM	IR Bus Enumerator	N/A	system32\drivers\irenum.sys	-
+0xe4e0d0	104	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	IPNAT	IP Network Address Translator	N/A	System32\drivers\ipnat.sys	-
+0xe4f450	103	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	IPMIDRV	IPMIDRV	N/A	system32\DRIVERS\IPMIDrv.sys	-
+0xe4e030	102	1024	SERVICE_AUTO_START	SERVICE_RUNNING	SERVICE_WIN32_SHARE_PROCESS	iphlpsvc	IP Helper	C:\Windows\system32\svchost.exe -k netsvcs	%SystemRoot%\System32\svchost.exe -k NetSvcs	%SystemRoot%\System32\iphlpsvc.dll
+0xe4df90	101	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	IpFilterDriver	IP Traffic Filter Driver	N/A	system32\DRIVERS\ipfltdrv.sys	-
+0xe51050	100	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_WIN32_SHARE_PROCESS	IPBusEnum	PnP-X IP Bus Enumerator	N/A	%SystemRoot%\system32\svchost.exe -k LocalSystemNetworkRestricted	%SystemRoot%\system32\ipbusenum.dll
+0xe4def0	99	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	ioatdma	Intel(R) QuickData Technology Device	N/A	\SystemRoot\system32\drivers\qd26032.sys	-
+0xe4de50	98	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	intelppm	Intel Processor Driver	N/A	system32\DRIVERS\intelppm.sys	-
+0xe4ddb0	97	N/A	SERVICE_BOOT_START	SERVICE_RUNNING	SERVICE_KERNEL_DRIVER	intelide	intelide	\Driver\intelide	system32\drivers\intelide.sys	-
+0xe4dd10	96	1024	SERVICE_AUTO_START	SERVICE_RUNNING	SERVICE_WIN32_SHARE_PROCESS	IKEEXT	IKE and AuthIP IPsec Keying Modules	C:\Windows\system32\svchost.exe -k netsvcs	%systemroot%\system32\svchost.exe -k netsvcs	%SystemRoot%\System32\ikeext.dll
+0xe4dc70	95	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	iirsp	iirsp	N/A	\SystemRoot\system32\drivers\iirsp.sys	-
+0xe4f3b8	94	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_WIN32_SHARE_PROCESS	idsvc	Windows CardSpace	N/A	"%systemroot%\Microsoft.NET\Framework\v3.0\Windows Communication Foundation\infocard.exe"	-
+0xe4f320	93	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	iaStorV	Intel RAID Controller Vista	N/A	\SystemRoot\system32\drivers\iastorv.sys	-
+0xe4dbd0	92	N/A	SERVICE_SYSTEM_START	SERVICE_RUNNING	SERVICE_KERNEL_DRIVER	i8042prt	i8042 Keyboard and PS/2 Mouse Port Driver	\Driver\i8042prt	system32\DRIVERS\i8042prt.sys	-
+0xe4db30	91	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	i2omp	i2omp	N/A	\SystemRoot\system32\drivers\i2omp.sys	-
+0xe4f288	90	N/A	SERVICE_DEMAND_START	SERVICE_RUNNING	SERVICE_KERNEL_DRIVER	HTTP	HTTP	\Driver\HTTP	system32\drivers\HTTP.sys	-
+0xe4f1f0	89	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	HpCISSs	HpCISSs	N/A	\SystemRoot\system32\drivers\hpcisss.sys	-
+0xe4da90	88	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_WIN32_SHARE_PROCESS	hkmsvc	Health Key and Certificate Management	N/A	%SystemRoot%\System32\svchost.exe -k netsvcs	-
+0xe4d9f0	87	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	HidUsb	Microsoft HID Class Driver	N/A	system32\DRIVERS\hidusb.sys	-
+0xe4d950	86	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_WIN32_SHARE_PROCESS	hidserv	Human Interface Device Access	N/A	%SystemRoot%\system32\svchost.exe -k LocalSystemNetworkRestricted	%SystemRoot%\system32\hidserv.dll
+0xe4d8b0	85	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	HidIr	Microsoft Infrared HID Driver	N/A	\SystemRoot\system32\drivers\hidir.sys	-
+0xe4f158	84	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	HidBth	Microsoft Bluetooth HID Miniport	N/A	\SystemRoot\system32\drivers\hidbth.sys	-
+0xe4d810	83	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	HDAudBus	Microsoft UAA Bus Driver for High Definition Audio	N/A	system32\DRIVERS\HDAudBus.sys	-
+0xe4d770	82	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	HdAudAddService	Microsoft 1.1 UAA Function Driver for High Definition Audio Service	N/A	system32\drivers\HdAudio.sys	-
+0xe50fa0	81	1012	SERVICE_AUTO_START	SERVICE_RUNNING	SERVICE_WIN32_OWN_PROCESS	gpsvc	Group Policy Client	C:\Windows\system32\svchost.exe -k GPSvcGroup	%windir%\system32\svchost.exe -k GPSvcGroup	%SystemRoot%\System32\gpsvc.dll
+0xe4f0c0	80	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	gagp30kx	Microsoft Generic AGPv3.0 Filter for K8 Processor Platforms	N/A	\SystemRoot\system32\drivers\gagp30kx.sys	-
+0xe4d6d0	79	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_WIN32_OWN_PROCESS	FontCache3.0.0.0	Windows Presentation Foundation Font Cache 3.0.0.0	N/A	%systemroot%\Microsoft.Net\Framework\v3.0\WPF\PresentationFontCache.exe	-
+0xe50ef0	78	N/A	SERVICE_BOOT_START	SERVICE_RUNNING	SERVICE_FILE_SYSTEM_DRIVER	FltMgr	FltMgr	\FileSystem\FltMgr	system32\drivers\fltmgr.sys	-
+0xe4d630	77	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	flpydisk	Floppy Disk Driver	N/A	system32\DRIVERS\flpydisk.sys	-
+0xe4d590	76	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_FILE_SYSTEM_DRIVER	Filetrace	Filetrace	N/A	system32\drivers\filetrace.sys	-
+0xe4d4f0	75	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_FILE_SYSTEM_DRIVER	FileInfo	File Information FS MiniFilter	N/A	system32\drivers\fileinfo.sys	-
+0xe4d450	74	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_WIN32_SHARE_PROCESS	FDResPub	Function Discovery Resource Publication	N/A	%SystemRoot%\system32\svchost.exe -k LocalService	%SystemRoot%\system32\fdrespub.dll
+0xe4d3b0	73	1108	SERVICE_DEMAND_START	SERVICE_RUNNING	SERVICE_WIN32_SHARE_PROCESS	fdPHost	Function Discovery Provider Host	C:\Windows\system32\svchost.exe -k LocalService	%SystemRoot%\system32\svchost.exe -k LocalService	%SystemRoot%\system32\fdPHost.dll
+0xe4d310	72	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	fdc	Floppy Disk Controller Driver	N/A	system32\DRIVERS\fdc.sys	-
+0xe4f028	71	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_WIN32_SHARE_PROCESS	FCRegSvc	Microsoft Fibre Channel Platform Registration Service	N/A	%systemroot%\system32\svchost.exe -k LocalServiceNetworkRestricted	%systemroot%\system32\FCRegSvc.dll
+0xe4d270	70	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_FILE_SYSTEM_DRIVER	fastfat	FAT12/16/32 File System Driver	N/A	-	-
+0xe4d1d0	69	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_FILE_SYSTEM_DRIVER	exfat	exFAT File System Driver	N/A	-	-
+0xe4ef90	68	1108	SERVICE_AUTO_START	SERVICE_RUNNING	SERVICE_WIN32_SHARE_PROCESS	EventSystem	COM+ Event System	C:\Windows\system32\svchost.exe -k LocalService	%SystemRoot%\system32\svchost.exe -k LocalService	%systemroot%\system32\es.dll
+0xe50e48	67	984	SERVICE_AUTO_START	SERVICE_RUNNING	SERVICE_WIN32_SHARE_PROCESS	EventLog	Windows Event Log	C:\Windows\System32\svchost.exe -k LocalServiceNetworkRestricted	%SystemRoot%\System32\svchost.exe -k LocalServiceNetworkRestricted	-
+0xe4d130	66	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	ErrDev	Microsoft Hardware Error Device Driver	N/A	\SystemRoot\system32\drivers\errdev.sys	-
+0xe4d090	65	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	elxstor	elxstor	N/A	\SystemRoot\system32\drivers\elxstor.sys	-
+0xe4cff0	64	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_WIN32_SHARE_PROCESS	EapHost	Extensible Authentication Protocol	N/A	%SystemRoot%\System32\svchost.exe -k netsvcs	%SystemRoot%\System32\eapsvc.dll
+0xe4cf50	63	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	E1G60	Intel(R) PRO/1000 NDIS 6 Adapter Driver	N/A	system32\DRIVERS\E1G60I32.sys	-
+0xe4eef8	62	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	DXGKrnl	LDDM Graphics Subsystem	N/A	\SystemRoot\System32\drivers\dxgkrnl.sys	-
+0xe4ceb0	61	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	drmkaud	Microsoft Kernel DRM Audio Descrambler	N/A	system32\drivers\drmkaud.sys	-
+0xe4ce10	60	1352	SERVICE_AUTO_START	SERVICE_RUNNING	SERVICE_WIN32_SHARE_PROCESS	DPS	Diagnostic Policy Service	C:\Windows\system32\svchost.exe -k LocalServiceNoNetwork	%SystemRoot%\System32\svchost.exe -k LocalServiceNoNetwork	%SystemRoot%\system32\dps.dll
+0xe4ee60	59	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_WIN32_SHARE_PROCESS	dot3svc	Wired AutoConfig	N/A	%SystemRoot%\system32\svchost.exe -k LocalSystemNetworkRestricted	%SystemRoot%\System32\dot3svc.dll
+0xe4cd70	58	1204	SERVICE_AUTO_START	SERVICE_RUNNING	SERVICE_WIN32_SHARE_PROCESS	Dnscache	DNS Client	C:\Windows\system32\svchost.exe -k NetworkService	%SystemRoot%\system32\svchost.exe -k NetworkService	%SystemRoot%\System32\dnsrslvr.dll
+0xe4ccd0	57	N/A	SERVICE_BOOT_START	SERVICE_RUNNING	SERVICE_KERNEL_DRIVER	disk	Disk Driver	\Driver\disk	system32\drivers\disk.sys	-
+0xe4edb0	56	984	SERVICE_AUTO_START	SERVICE_RUNNING	SERVICE_WIN32_SHARE_PROCESS	Dhcp	DHCP Client	C:\Windows\System32\svchost.exe -k LocalServiceNetworkRestricted	%SystemRoot%\system32\svchost.exe -k LocalServiceNetworkRestricted	%SystemRoot%\System32\dhcpcsvc.dll
+0xe4ed18	55	N/A	SERVICE_SYSTEM_START	SERVICE_RUNNING	SERVICE_FILE_SYSTEM_DRIVER	DfsC	DFS Namespace Client Driver	\FileSystem\DfsC	System32\Drivers\dfsc.sys	-
+0xe4ec80	54	792	SERVICE_AUTO_START	SERVICE_RUNNING	SERVICE_WIN32_SHARE_PROCESS	DcomLaunch	DCOM Server Process Launcher	C:\Windows\system32\svchost.exe -k DcomLaunch	%SystemRoot%\system32\svchost.exe -k DcomLaunch	%SystemRoot%\system32\rpcss.dll
+0xe4ebd8	53	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_WIN32_SHARE_PROCESS	CscService	Offline Files	N/A	%SystemRoot%\System32\svchost.exe -k LocalSystemNetworkRestricted	%SystemRoot%\System32\cscsvc.dll
+0xe4eb30	52	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	CSC	Offline Files Driver	N/A	system32\drivers\csc.sys	-
+0xe4ea98	51	1204	SERVICE_AUTO_START	SERVICE_RUNNING	SERVICE_WIN32_SHARE_PROCESS	CryptSvc	Cryptographic Services	C:\Windows\system32\svchost.exe -k NetworkService	%SystemRoot%\system32\svchost.exe -k NetworkService	%SystemRoot%\system32\cryptsvc.dll
+0xe4cc30	50	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	Crusoe	Transmeta Crusoe Processor Driver	N/A	\SystemRoot\system32\drivers\crusoe.sys	-
+0xe4cb90	49	N/A	SERVICE_BOOT_START	SERVICE_RUNNING	SERVICE_KERNEL_DRIVER	crcdisk	Crcdisk Filter Driver	\Driver\crcdisk	system32\drivers\crcdisk.sys	-
+0xe4caf0	48	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_WIN32_OWN_PROCESS	COMSysApp	COM+ System Application	N/A	%SystemRoot%\system32\dllhost.exe /Processid:{02D4B3F1-FD88-11D1-960D-00805FC79235}	-
+0xe4ca50	47	N/A	SERVICE_BOOT_START	SERVICE_RUNNING	SERVICE_KERNEL_DRIVER	Compbatt	Microsoft Composite Battery Driver	\Driver\Compbatt	system32\DRIVERS\compbatt.sys	-
+0xe4c9b0	46	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	cmdide	cmdide	N/A	\SystemRoot\system32\drivers\cmdide.sys	-
+0xe4c910	45	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	CmBatt	Microsoft AC Adapter Driver	N/A	system32\DRIVERS\CmBatt.sys	-
+0xe4c870	44	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_WIN32_OWN_PROCESS	clr_optimization_v2.0.50727_32	Microsoft .NET Framework NGEN v2.0.50727_X86	N/A	%systemroot%\Microsoft.NET\Framework\v2.0.50727\mscorsvw.exe	-
+0xe4e9c8	43	N/A	SERVICE_BOOT_START	SERVICE_RUNNING	SERVICE_KERNEL_DRIVER	CLFS	Common Log (CLFS)	\Driver\CLFS	System32\CLFS.sys	-
+0xe4e930	42	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	circlass	Consumer IR Devices	N/A	\SystemRoot\system32\drivers\circlass.sys	-
+0xe4c7d0	41	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_WIN32_SHARE_PROCESS	CertPropSvc	Certificate Propagation	N/A	%SystemRoot%\system32\svchost.exe -k netsvcs	%SystemRoot%\System32\certprop.dll
+0xe4e888	40	N/A	SERVICE_SYSTEM_START	SERVICE_RUNNING	SERVICE_KERNEL_DRIVER	cdrom	CD-ROM Driver	\Driver\cdrom	system32\DRIVERS\cdrom.sys	-
+0xe4e7f0	39	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_FILE_SYSTEM_DRIVER	cdfs	CD/DVD File System Reader	N/A	system32\DRIVERS\cdfs.sys	-
+0xe4e758	38	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	BTHMODEM	Bluetooth Serial Communications Driver	N/A	\SystemRoot\system32\drivers\bthmodem.sys	-
+0xe4c730	37	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	BrUsbSer	Brother MFC USB Serial WDM Driver	N/A	\SystemRoot\system32\drivers\brusbser.sys	-
+0xe4c690	36	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	BrUsbMdm	Brother MFC USB Fax Only Modem	N/A	\SystemRoot\system32\drivers\brusbmdm.sys	-
+0xe4c5f0	35	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	BrSerWdm	Brother WDM Serial driver	N/A	\SystemRoot\system32\drivers\brserwdm.sys	-
+0xe4c550	34	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	Brserid	Brother MFC Serial Port Interface Driver (WDM)	N/A	\SystemRoot\system32\drivers\brserid.sys	-
+0xe4c4b0	33	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_WIN32_SHARE_PROCESS	Browser	Computer Browser	N/A	%SystemRoot%\System32\svchost.exe -k netsvcs	%SystemRoot%\System32\browser.dll
+0xe4c410	32	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	BrFiltUp	Brother USB Mass-Storage Upper Filter Driver	N/A	\SystemRoot\system32\drivers\brfiltup.sys	-
+0xe4c370	31	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	BrFiltLo	Brother USB Mass-Storage Lower Filter Driver	N/A	\SystemRoot\system32\drivers\brfiltlo.sys	-
+0xe4c2b8	30	N/A	SERVICE_DEMAND_START	SERVICE_RUNNING	SERVICE_FILE_SYSTEM_DRIVER	bowser	bowser	\FileSystem\bowser	system32\DRIVERS\bowser.sys	-
+0xe419c0	29	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	blbdrive	blbdrive	N/A	\SystemRoot\system32\drivers\blbdrive.sys	-
+0xe41920	28	1024	SERVICE_AUTO_START	SERVICE_RUNNING	SERVICE_WIN32_SHARE_PROCESS	BITS	Background Intelligent Transfer Service	C:\Windows\system32\svchost.exe -k netsvcs	%SystemRoot%\System32\svchost.exe -k netsvcs	%SystemRoot%\System32\qmgr.dll
+0xe4d130	67	984	SERVICE_AUTO_START	SERVICE_RUNNING	SERVICE_WIN32_SHARE_PROCESS	EventLog	Windows Event Log	C:\Windows\System32\svchost.exe -k LocalServiceNetworkRestricted	%SystemRoot%\System32\svchost.exe -k LocalServiceNetworkRestricted	-
+0xe4d130	66	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	ErrDev	Microsoft Hardware Error Device Driver	N/A	\SystemRoot\system32\drivers\errdev.sys	-
+0xe4d090	65	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	elxstor	elxstor	N/A	\SystemRoot\system32\drivers\elxstor.sys	-
+0xe4cff0	64	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_WIN32_SHARE_PROCESS	EapHost	Extensible Authentication Protocol	N/A	%SystemRoot%\System32\svchost.exe -k netsvcs	%SystemRoot%\System32\eapsvc.dll
+0xe4cf50	63	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	E1G60	Intel(R) PRO/1000 NDIS 6 Adapter Driver	N/A	system32\DRIVERS\E1G60I32.sys	-
+0xe4eef8	62	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	DXGKrnl	LDDM Graphics Subsystem	N/A	\SystemRoot\System32\drivers\dxgkrnl.sys	-
+0xe4ceb0	61	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	drmkaud	Microsoft Kernel DRM Audio Descrambler	N/A	system32\drivers\drmkaud.sys	-
+0xe54ae0	244	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_WIN32_SHARE_PROCESS	SSDPSRV	SSDP Discovery	N/A	%SystemRoot%\system32\svchost.exe -k LocalService	%SystemRoot%\System32\ssdpsrv.dll
+0xe54ae0	243	N/A	SERVICE_DEMAND_START	SERVICE_RUNNING	SERVICE_FILE_SYSTEM_DRIVER	srvnet	srvnet	\FileSystem\srvnet	System32\DRIVERS\srvnet.sys	-
+0xe54a40	242	N/A	SERVICE_DEMAND_START	SERVICE_RUNNING	SERVICE_FILE_SYSTEM_DRIVER	srv2	srv2	\FileSystem\srv2	System32\DRIVERS\srv2.sys	-
+0xe50750	241	N/A	SERVICE_DEMAND_START	SERVICE_RUNNING	SERVICE_FILE_SYSTEM_DRIVER	srv	srv	\FileSystem\srv	System32\DRIVERS\srv.sys	-
+0xe4f0c0	81	1012	SERVICE_AUTO_START	SERVICE_RUNNING	SERVICE_WIN32_OWN_PROCESS	gpsvc	Group Policy Client	C:\Windows\system32\svchost.exe -k GPSvcGroup	%windir%\system32\svchost.exe -k GPSvcGroup	%SystemRoot%\System32\gpsvc.dll
+0xe4f0c0	80	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	gagp30kx	Microsoft Generic AGPv3.0 Filter for K8 Processor Platforms	N/A	\SystemRoot\system32\drivers\gagp30kx.sys	-
+0xe4d6d0	79	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_WIN32_OWN_PROCESS	FontCache3.0.0.0	Windows Presentation Foundation Font Cache 3.0.0.0	N/A	%systemroot%\Microsoft.Net\Framework\v3.0\WPF\PresentationFontCache.exe	-
+0xe50ef0	78	N/A	SERVICE_BOOT_START	SERVICE_RUNNING	SERVICE_FILE_SYSTEM_DRIVER	FltMgr	FltMgr	\FileSystem\FltMgr	system32\drivers\fltmgr.sys	-
+0xe4d630	77	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	flpydisk	Floppy Disk Driver	N/A	system32\DRIVERS\flpydisk.sys	-
+0xe4d590	76	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_FILE_SYSTEM_DRIVER	Filetrace	Filetrace	N/A	system32\drivers\filetrace.sys	-
+0xe4d4f0	75	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_FILE_SYSTEM_DRIVER	FileInfo	File Information FS MiniFilter	N/A	system32\drivers\fileinfo.sys	-
+0xe4d450	74	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_WIN32_SHARE_PROCESS	FDResPub	Function Discovery Resource Publication	N/A	%SystemRoot%\system32\svchost.exe -k LocalService	%SystemRoot%\system32\fdrespub.dll
+0xe57a58	263	1204	SERVICE_AUTO_START	SERVICE_RUNNING	SERVICE_WIN32_SHARE_PROCESS	TermService	Terminal Services	C:\Windows\system32\svchost.exe -k NetworkService	%SystemRoot%\System32\svchost.exe -k NetworkService	%SystemRoot%\System32\termsrv.dll
+0xe57a58	262	N/A	SERVICE_SYSTEM_START	SERVICE_RUNNING	SERVICE_KERNEL_DRIVER	TermDD	Terminal Device Driver	\Driver\TermDD	system32\DRIVERS\termdd.sys	-
+0xe55a70	261	N/A	SERVICE_SYSTEM_START	SERVICE_RUNNING	SERVICE_KERNEL_DRIVER	tdx	NetIO Legacy TDI Support Driver	\Driver\tdx	system32\DRIVERS\tdx.sys	-
+0xe50a48	260	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	TDTCP	TDTCP	N/A	system32\drivers\tdtcp.sys	-
+0xe509b0	259	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	TDPIPE	TDPIPE	N/A	system32\drivers\tdpipe.sys	-
+0xe55260	258	N/A	SERVICE_AUTO_START	SERVICE_RUNNING	SERVICE_KERNEL_DRIVER	tcpipreg	TCP/IP Registry Compatibility	\Driver\tcpipreg	System32\drivers\tcpipreg.sys	-
+0xe551c0	257	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	Tcpip6	Microsoft IPv6 Protocol Driver	N/A	system32\DRIVERS\tcpip.sys	-
+0xe55120	256	N/A	SERVICE_BOOT_START	SERVICE_RUNNING	SERVICE_KERNEL_DRIVER	Tcpip	TCP/IP Protocol Driver	\Driver\Tcpip	System32\drivers\tcpip.sys	-
+0xe50918	255	N/A	SERVICE_AUTO_START	SERVICE_STOPPED	SERVICE_WIN32_SHARE_PROCESS	TBS	TPM Base Services	N/A	%SystemRoot%\System32\svchost.exe -k LocalService	%SystemRoot%\System32\tbssvc.dll
+0xe50880	254	2424	SERVICE_DEMAND_START	SERVICE_RUNNING	SERVICE_WIN32_OWN_PROCESS	TapiSrv	Telephony	C:\Windows\System32\svchost.exe -k tapisrv	%SystemRoot%\System32\svchost.exe -k tapisrv	%SystemRoot%\System32\tapisrv.dll
+0xe55080	253	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_WIN32_SHARE_PROCESS	SysMain	Superfetch	N/A	%systemroot%\system32\svchost.exe -k LocalSystemNetworkRestricted	%systemroot%\system32\sysmain.dll
+0xe54fe0	252	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	Sym_u3	Sym_u3	N/A	\SystemRoot\system32\drivers\sym_u3.sys	-
+0xe54f40	251	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	Sym_hi	Sym_hi	N/A	\SystemRoot\system32\drivers\sym_hi.sys	-
+0xe54ea0	250	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	Symc8xx	Symc8xx	N/A	\SystemRoot\system32\drivers\symc8xx.sys	-
+0xe54e00	249	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_WIN32_OWN_PROCESS	swprv	Microsoft Software Shadow Copy Provider	N/A	%SystemRoot%\System32\svchost.exe -k swprv	%Systemroot%\System32\swprv.dll
+0xe507e8	248	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	swenum	Software Bus Driver	N/A	system32\DRIVERS\swenum.sys	-
+0xe54d60	247	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	storvsc	storvsc	N/A	\SystemRoot\system32\drivers\storvsc.sys	-
+0xe54cc0	246	N/A	SERVICE_BOOT_START	SERVICE_RUNNING	SERVICE_KERNEL_DRIVER	storflt	Disk VMBUS Acceleration Filter Driver	\Driver\storflt	system32\drivers\storflt.sys	-
+0xe54c20	245	1108	SERVICE_DEMAND_START	SERVICE_RUNNING	SERVICE_WIN32_SHARE_PROCESS	SstpSvc	Secure Socket Tunneling Protocol Service	C:\Windows\system32\svchost.exe -k LocalService	%SystemRoot%\system32\svchost.exe -k LocalService	%SystemRoot%\system32\sstpsvc.dll
+0xe54b80	244	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_WIN32_SHARE_PROCESS	SSDPSRV	SSDP Discovery	N/A	%SystemRoot%\system32\svchost.exe -k LocalService	%SystemRoot%\System32\ssdpsrv.dll
+0xe54ae0	243	N/A	SERVICE_DEMAND_START	SERVICE_RUNNING	SERVICE_FILE_SYSTEM_DRIVER	srvnet	srvnet	\FileSystem\srvnet	System32\DRIVERS\srvnet.sys	-
+0xe54a40	242	N/A	SERVICE_DEMAND_START	SERVICE_RUNNING	SERVICE_FILE_SYSTEM_DRIVER	srv2	srv2	\FileSystem\srv2	System32\DRIVERS\srv2.sys	-
+0xe50750	241	N/A	SERVICE_DEMAND_START	SERVICE_RUNNING	SERVICE_FILE_SYSTEM_DRIVER	srv	srv	\FileSystem\srv	System32\DRIVERS\srv.sys	-
+0xe540e0	217	1024	SERVICE_AUTO_START	SERVICE_RUNNING	SERVICE_WIN32_SHARE_PROCESS	Schedule	Task Scheduler	C:\Windows\system32\svchost.exe -k netsvcs	%systemroot%\system32\svchost.exe -k netsvcs	%systemroot%\system32\schedsvc.dll
+0xe540e0	216	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_WIN32_SHARE_PROCESS	SCardSvr	Smart Card	N/A	%SystemRoot%\system32\svchost.exe -k LocalService	%SystemRoot%\System32\SCardSvr.dll
+0xe54040	215	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	sbp2port	SBP-2 Transport/Protocol Bus Driver	N/A	\SystemRoot\system32\drivers\sbp2port.sys	-
+0xe53460	185	792	SERVICE_AUTO_START	SERVICE_RUNNING	SERVICE_WIN32_SHARE_PROCESS	PlugPlay	Plug and Play	C:\Windows\system32\svchost.exe -k DcomLaunch	%SystemRoot%\system32\svchost.exe -k DcomLaunch	%SystemRoot%\system32\umpnpmgr.dll
+0xe53460	184	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_WIN32_SHARE_PROCESS	pla	Performance Logs & Alerts	N/A	%SystemRoot%\System32\svchost.exe -k LocalServiceNoNetwork	%systemroot%\system32\pla.dll
+0xe50030	183	N/A	SERVICE_AUTO_START	SERVICE_RUNNING	SERVICE_KERNEL_DRIVER	PEAUTH	PEAUTH	\Driver\PEAUTH	system32\drivers\peauth.sys	-
+0xe533c0	182	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	pcmcia	pcmcia	N/A	\SystemRoot\system32\drivers\pcmcia.sys	-
+0xe53320	181	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	pciide	pciide	N/A	\SystemRoot\system32\drivers\pciide.sys	-
+0xe53058	180	N/A	SERVICE_BOOT_START	SERVICE_RUNNING	SERVICE_KERNEL_DRIVER	pci	PCI Bus Driver	\Driver\pci	system32\drivers\pci.sys	-
+0xe4ff98	179	N/A	SERVICE_AUTO_START	SERVICE_RUNNING	SERVICE_KERNEL_DRIVER	Parvdm	Parvdm	\Driver\Parvdm	system32\DRIVERS\parvdm.sys	-
+0xe52fb8	178	N/A	SERVICE_BOOT_START	SERVICE_RUNNING	SERVICE_KERNEL_DRIVER	partmgr	Partition Manager	\Driver\partmgr	System32\drivers\partmgr.sys	-
+0xe52f18	177	N/A	SERVICE_DEMAND_START	SERVICE_RUNNING	SERVICE_KERNEL_DRIVER	Parport	Parallel port driver	\Driver\Parport	system32\DRIVERS\parport.sys	-
+0xe52e78	176	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	ohci1394	NEC FireWarden OHCI Compliant IEEE 1394 Host Controller	N/A	\SystemRoot\system32\drivers\ohci1394.sys	-
+0xe52dd8	175	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	nv_agp	NVIDIA nForce AGP Bus Filter	N/A	\SystemRoot\system32\drivers\nv_agp.sys	-
+0xe52d38	174	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	nvstor	nvstor	N/A	\SystemRoot\system32\drivers\nvstor.sys	-
+0xe52c98	173	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	nvraid	NVIDIA nForce RAID Driver   	N/A	\SystemRoot\system32\drivers\nvraid.sys	-
+0xe52bf8	172	N/A	SERVICE_SYSTEM_START	SERVICE_RUNNING	SERVICE_KERNEL_DRIVER	Null	Null	\Driver\Null	-	-
+0xe4ff00	171	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	ntrigdigi	N-trig HID Tablet Driver	N/A	\SystemRoot\system32\drivers\ntrigdigi.sys	-
+0xe52b58	170	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_FILE_SYSTEM_DRIVER	Ntfs	Ntfs	N/A	-	-
+0xe4fe68	169	N/A	SERVICE_SYSTEM_START	SERVICE_RUNNING	SERVICE_KERNEL_DRIVER	nsiproxy	NSI proxy service	\Driver\nsiproxy	system32\drivers\nsiproxy.sys	-
+0xe50e48	68	1108	SERVICE_AUTO_START	SERVICE_RUNNING	SERVICE_WIN32_SHARE_PROCESS	EventSystem	COM+ Event System	C:\Windows\system32\svchost.exe -k LocalService	%SystemRoot%\system32\svchost.exe -k LocalService	%systemroot%\system32\es.dll
+0xe51578	119	984	SERVICE_AUTO_START	SERVICE_RUNNING	SERVICE_WIN32_SHARE_PROCESS	lmhosts	TCP/IP NetBIOS Helper	C:\Windows\System32\svchost.exe -k LocalServiceNetworkRestricted	%SystemRoot%\system32\svchost.exe -k LocalServiceNetworkRestricted	%SystemRoot%\System32\lmhsvc.dll
+0xe51578	118	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_WIN32_SHARE_PROCESS	lltdsvc	Link-Layer Topology Discovery Mapper	N/A	%SystemRoot%\System32\svchost.exe -k LocalService	%SystemRoot%\System32\lltdsvc.dll
+0xe514d8	117	N/A	SERVICE_AUTO_START	SERVICE_RUNNING	SERVICE_KERNEL_DRIVER	lltdio	Link-Layer Topology Discovery Mapper I/O Driver	\Driver\lltdio	system32\DRIVERS\lltdio.sys	-
+0xe531a8	116	1108	SERVICE_AUTO_START	SERVICE_RUNNING	SERVICE_WIN32_SHARE_PROCESS	LanmanWorkstation	Workstation	C:\Windows\system32\svchost.exe -k LocalService	%SystemRoot%\System32\svchost.exe -k LocalService	%SystemRoot%\System32\wkssvc.dll
+0xe4ed18	56	984	SERVICE_AUTO_START	SERVICE_RUNNING	SERVICE_WIN32_SHARE_PROCESS	Dhcp	DHCP Client	C:\Windows\System32\svchost.exe -k LocalServiceNetworkRestricted	%SystemRoot%\system32\svchost.exe -k LocalServiceNetworkRestricted	%SystemRoot%\System32\dhcpcsvc.dll
+0xe4ed18	55	N/A	SERVICE_SYSTEM_START	SERVICE_RUNNING	SERVICE_FILE_SYSTEM_DRIVER	DfsC	DFS Namespace Client Driver	\FileSystem\DfsC	System32\Drivers\dfsc.sys	-
+0xe50290	208	892	SERVICE_AUTO_START	SERVICE_RUNNING	SERVICE_WIN32_SHARE_PROCESS	RpcSs	Remote Procedure Call (RPC)	C:\Windows\system32\svchost.exe -k rpcss	%SystemRoot%\system32\svchost.exe -k rpcss	%SystemRoot%\system32\rpcss.dll
+0xe50290	207	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_WIN32_OWN_PROCESS	RpcLocator	Remote Procedure Call (RPC) Locator	N/A	%SystemRoot%\system32\locator.exe	-
+0xe40ae0	6	1024	SERVICE_AUTO_START	SERVICE_RUNNING	SERVICE_WIN32_SHARE_PROCESS	AeLookupSvc	Application Experience	C:\Windows\system32\svchost.exe -k netsvcs	%systemroot%\system32\svchost.exe -k netsvcs	%SystemRoot%\System32\aelupsvc.dll
+0xe40ae0	5	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	adpu320	adpu320	N/A	\SystemRoot\system32\drivers\adpu320.sys	-
+0xe40a40	4	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	adpu160m	adpu160m	N/A	\SystemRoot\system32\drivers\adpu160m.sys	-
+0xe409a0	3	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	adpahci	adpahci	N/A	\SystemRoot\system32\drivers\adpahci.sys	-
+0xe40900	2	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	adp94xx	adp94xx	N/A	\SystemRoot\system32\drivers\adp94xx.sys	-
+0xe40860	1	N/A	SERVICE_BOOT_START	SERVICE_RUNNING	SERVICE_KERNEL_DRIVER	ACPI	Microsoft ACPI Driver	\Driver\ACPI	system32\drivers\acpi.sys	-
+0xe4ee60	60	1352	SERVICE_AUTO_START	SERVICE_RUNNING	SERVICE_WIN32_SHARE_PROCESS	DPS	Diagnostic Policy Service	C:\Windows\system32\svchost.exe -k LocalServiceNoNetwork	%SystemRoot%\System32\svchost.exe -k LocalServiceNoNetwork	%SystemRoot%\system32\dps.dll
+0xe4ee60	59	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_WIN32_SHARE_PROCESS	dot3svc	Wired AutoConfig	N/A	%SystemRoot%\system32\svchost.exe -k LocalSystemNetworkRestricted	%SystemRoot%\System32\dot3svc.dll
+0xe528d8	163	1108	SERVICE_AUTO_START	SERVICE_RUNNING	SERVICE_WIN32_SHARE_PROCESS	netprofm	Network List Service	C:\Windows\system32\svchost.exe -k LocalService	%SystemRoot%\System32\svchost.exe -k LocalService	%SystemRoot%\System32\netprofm.dll
+0xe52a18	166	1204	SERVICE_AUTO_START	SERVICE_RUNNING	SERVICE_WIN32_SHARE_PROCESS	NlaSvc	Network Location Awareness	C:\Windows\system32\svchost.exe -k NetworkService	%SystemRoot%\System32\svchost.exe -k NetworkService	%SystemRoot%\System32\nlasvc.dll
+0xe52a18	165	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	nfrd960	nfrd960	N/A	\SystemRoot\system32\drivers\nfrd960.sys	-
+0xe52978	164	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_WIN32_SHARE_PROCESS	NetTcpPortSharing	Net.Tcp Port Sharing Service	N/A	"%systemroot%\Microsoft.NET\Framework\v3.0\Windows Communication Foundation\SMSvcHost.exe"	-
+0xe535a0	189	1024	SERVICE_AUTO_START	SERVICE_RUNNING	SERVICE_WIN32_SHARE_PROCESS	ProfSvc	User Profile Service	C:\Windows\system32\svchost.exe -k netsvcs	%systemroot%\system32\svchost.exe -k netsvcs	%systemroot%\system32\profsvc.dll
+0xe535a0	188	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	Processor	Processor Driver	N/A	\SystemRoot\system32\drivers\processr.sys	-
+0xe53500	187	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	PptpMiniport	WAN Miniport (PPTP)	N/A	system32\DRIVERS\raspptp.sys	-
+0xe55bb0	266	1176	SERVICE_AUTO_START	SERVICE_RUNNING	SERVICE_WIN32_SHARE_PROCESS	TrkWks	Distributed Link Tracking Client	C:\Windows\System32\svchost.exe -k LocalSystemNetworkRestricted	%SystemRoot%\System32\svchost.exe -k LocalSystemNetworkRestricted	%SystemRoot%\System32\trkwks.dll
+0xe55bb0	265	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_WIN32_SHARE_PROCESS	THREADORDER	Thread Ordering Server	N/A	%SystemRoot%\system32\svchost.exe -k LocalService	%SystemRoot%\system32\mmcss.dll
+0xe57b00	264	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_WIN32_SHARE_PROCESS	Themes	Themes	N/A	%SystemRoot%\System32\svchost.exe -k netsvcs	%SystemRoot%\system32\shsvcs.dll
+0xe55b10	263	1204	SERVICE_AUTO_START	SERVICE_RUNNING	SERVICE_WIN32_SHARE_PROCESS	TermService	Terminal Services	C:\Windows\system32\svchost.exe -k NetworkService	%SystemRoot%\System32\svchost.exe -k NetworkService	%SystemRoot%\System32\termsrv.dll
+0xe57a58	262	N/A	SERVICE_SYSTEM_START	SERVICE_RUNNING	SERVICE_KERNEL_DRIVER	TermDD	Terminal Device Driver	\Driver\TermDD	system32\DRIVERS\termdd.sys	-
+0xe55a70	261	N/A	SERVICE_SYSTEM_START	SERVICE_RUNNING	SERVICE_KERNEL_DRIVER	tdx	NetIO Legacy TDI Support Driver	\Driver\tdx	system32\DRIVERS\tdx.sys	-
+0xe50a48	260	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	TDTCP	TDTCP	N/A	system32\drivers\tdtcp.sys	-
+0xe509b0	259	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	TDPIPE	TDPIPE	N/A	system32\drivers\tdpipe.sys	-
+0xe55260	258	N/A	SERVICE_AUTO_START	SERVICE_RUNNING	SERVICE_KERNEL_DRIVER	tcpipreg	TCP/IP Registry Compatibility	\Driver\tcpipreg	System32\drivers\tcpipreg.sys	-
+0xe551c0	257	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	Tcpip6	Microsoft IPv6 Protocol Driver	N/A	system32\DRIVERS\tcpip.sys	-
+0xe55120	256	N/A	SERVICE_BOOT_START	SERVICE_RUNNING	SERVICE_KERNEL_DRIVER	Tcpip	TCP/IP Protocol Driver	\Driver\Tcpip	System32\drivers\tcpip.sys	-
+0xe50918	255	N/A	SERVICE_AUTO_START	SERVICE_STOPPED	SERVICE_WIN32_SHARE_PROCESS	TBS	TPM Base Services	N/A	%SystemRoot%\System32\svchost.exe -k LocalService	%SystemRoot%\System32\tbssvc.dll
+0xe41108	16	1512	SERVICE_AUTO_START	SERVICE_RUNNING	SERVICE_WIN32_SHARE_PROCESS	AppHostSvc	Application Host Helper Service	C:\Windows\system32\svchost.exe -k apphost	%windir%\system32\svchost.exe -k apphost	%windir%\system32\inetsrv\apphostsvc.dll
+0xe41108	15	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	AmdK8	AMD K8 Processor Driver	N/A	\SystemRoot\system32\drivers\amdk8.sys	-
+0xe41070	14	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	AmdK7	AMD K7 Processor Driver	N/A	\SystemRoot\system32\drivers\amdk7.sys	-
+0xe40fd8	13	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	amdide	amdide	N/A	\SystemRoot\system32\drivers\amdide.sys	-
+0xe40f38	12	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	amdagp	AMD AGP Bus Filter Driver	N/A	\SystemRoot\system32\drivers\amdagp.sys	-
+0xe40e98	11	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	aliide	aliide	N/A	\SystemRoot\system32\drivers\aliide.sys	-
+0xe40df8	10	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_WIN32_OWN_PROCESS	ALG	Application Layer Gateway Service	N/A	%SystemRoot%\System32\alg.exe	-
+0xe40d60	9	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	aic78xx	aic78xx	N/A	\SystemRoot\system32\drivers\djsvs.sys	-
+0xe40cc0	8	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	agp440	Intel AGP Bus Filter	N/A	\SystemRoot\system32\drivers\agp440.sys	-
+0xe40c20	7	N/A	SERVICE_SYSTEM_START	SERVICE_RUNNING	SERVICE_KERNEL_DRIVER	AFD	Ancilliary Function Driver for Winsock	\Driver\AFD	\SystemRoot\system32\drivers\afd.sys	-
+0xe4ebd8	54	792	SERVICE_AUTO_START	SERVICE_RUNNING	SERVICE_WIN32_SHARE_PROCESS	DcomLaunch	DCOM Server Process Launcher	C:\Windows\system32\svchost.exe -k DcomLaunch	%SystemRoot%\system32\svchost.exe -k DcomLaunch	%SystemRoot%\system32\rpcss.dll
+0xe4ebd8	53	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_WIN32_SHARE_PROCESS	CscService	Offline Files	N/A	%SystemRoot%\System32\svchost.exe -k LocalSystemNetworkRestricted	%SystemRoot%\System32\cscsvc.dll
+0xe4eb30	52	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	CSC	Offline Files Driver	N/A	system32\drivers\csc.sys	-
+0xe55308	186	1556	SERVICE_AUTO_START	SERVICE_RUNNING	SERVICE_WIN32_SHARE_PROCESS	PolicyAgent	IPsec Policy Agent	C:\Windows\system32\svchost.exe -k NetworkServiceNetworkRestricted	%SystemRoot%\system32\svchost.exe -k NetworkServiceNetworkRestricted	%SystemRoot%\System32\ipsecsvc.dll
+0xe56e70	307	1108	SERVICE_AUTO_START	SERVICE_RUNNING	SERVICE_WIN32_SHARE_PROCESS	W32Time	Windows Time	C:\Windows\system32\svchost.exe -k LocalService	%SystemRoot%\system32\svchost.exe -k LocalService	%systemroot%\system32\w32time.dll
+0xe56e70	306	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_WIN32_OWN_PROCESS	VSS	Volume Shadow Copy	N/A	%systemroot%\system32\vssvc.exe	-
+0xe59da0	305	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	vsmraid	vsmraid	N/A	\SystemRoot\system32\drivers\vsmraid.sys	-
+0xe56dd0	304	N/A	SERVICE_BOOT_START	SERVICE_RUNNING	SERVICE_KERNEL_DRIVER	volsnap	Storage volumes	\Driver\volsnap	system32\drivers\volsnap.sys	-
+0xe56d30	303	N/A	SERVICE_BOOT_START	SERVICE_RUNNING	SERVICE_KERNEL_DRIVER	volmgrx	Dynamic Volume Manager	\Driver\volmgrx	System32\drivers\volmgrx.sys	-
+0xe56c90	302	N/A	SERVICE_BOOT_START	SERVICE_RUNNING	SERVICE_KERNEL_DRIVER	volmgr	Volume Manager Driver	\Driver\volmgr	system32\drivers\volmgr.sys	-
+0xe56bf0	301	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	vmbus	vmbus	N/A	\SystemRoot\system32\drivers\vmbus.sys	-
+0xe59d08	300	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	viaide	viaide	N/A	\SystemRoot\system32\drivers\viaide.sys	-
+0xe56b50	299	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	ViaC7	VIA C7 Processor Driver	N/A	\SystemRoot\system32\drivers\viac7.sys	-
+0xe59c70	298	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	viaagp	VIA AGP Bus Filter	N/A	\SystemRoot\system32\drivers\viaagp.sys	-
+0xe56ab0	297	N/A	SERVICE_SYSTEM_START	SERVICE_RUNNING	SERVICE_KERNEL_DRIVER	VgaSave	VgaSave	\Driver\VgaSave	\SystemRoot\System32\drivers\vga.sys	-
+0xe56a10	296	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	vga	vga	N/A	system32\DRIVERS\vgapnp.sys	-
+0xe50d40	295	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_WIN32_OWN_PROCESS	vds	Virtual Disk	N/A	%SystemRoot%\System32\vds.exe	-
+0xe50ca8	294	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	VBoxVideo	VBoxVideo	N/A	system32\DRIVERS\VBoxVideo.sys	-
+0xe56970	293	N/A	SERVICE_SYSTEM_START	SERVICE_RUNNING	SERVICE_FILE_SYSTEM_DRIVER	VBoxSF	VirtualBox Shared Folders	\FileSystem\VBoxSF	system32\drivers\VBoxSF.sys	-
+0xe568d0	292	836	SERVICE_AUTO_START	SERVICE_RUNNING	SERVICE_WIN32_OWN_PROCESS	VBoxService	VirtualBox Guest Additions Service	system32\VBoxService.exe	system32\VBoxService.exe	-
+0xe57d18	291	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	VBoxMouse	VirtualBox Guest Mouse Service	N/A	system32\DRIVERS\VBoxMouse.sys	-
+0xe56830	290	N/A	SERVICE_BOOT_START	SERVICE_RUNNING	SERVICE_KERNEL_DRIVER	VBoxGuest	VirtualBox Guest Driver	\Driver\VBoxGuest	system32\DRIVERS\VBoxGuest.sys	-
+0xe56790	289	1176	SERVICE_AUTO_START	SERVICE_RUNNING	SERVICE_WIN32_SHARE_PROCESS	UxSms	Desktop Window Manager Session Manager	C:\Windows\System32\svchost.exe -k LocalSystemNetworkRestricted	%SystemRoot%\System32\svchost.exe -k LocalSystemNetworkRestricted	%SystemRoot%\System32\uxsms.dll
+0xe50c10	288	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	usbuhci	Microsoft USB Universal Host Controller Miniport Driver	N/A	system32\DRIVERS\usbuhci.sys	-
+0xe566f0	287	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	USBSTOR	USB Mass Storage Driver	N/A	\SystemRoot\system32\drivers\usbstor.sys	-
+0xe56650	286	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	usbprint	Microsoft USB PRINTER Class	N/A	\SystemRoot\system32\drivers\usbprint.sys	-
+0xe565b0	285	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	usbohci	Microsoft USB Open Host Controller Miniport Driver	N/A	system32\DRIVERS\usbohci.sys	-
+0xe56510	284	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	usbhub	USB2 Enabled Hub	N/A	system32\DRIVERS\usbhub.sys	-
+0xe56470	283	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	usbehci	Microsoft USB 2.0 Enhanced Host Controller Miniport Driver	N/A	system32\DRIVERS\usbehci.sys	-
+0xe563d0	282	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	usbcir	eHome Infrared Receiver (USBCIR)	N/A	\SystemRoot\system32\drivers\usbcir.sys	-
+0xe56330	281	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	usbccgp	Microsoft USB Generic Parent Driver	N/A	\SystemRoot\system32\drivers\usbccgp.sys	-
+0xe56290	280	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_WIN32_SHARE_PROCESS	upnphost	UPnP Device Host	N/A	%SystemRoot%\system32\svchost.exe -k LocalService	%SystemRoot%\System32\upnphost.dll
+0xe561f0	279	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_WIN32_SHARE_PROCESS	UmRdpService	Terminal Services UserMode Port Redirector	N/A	%SystemRoot%\System32\svchost.exe -k LocalSystemNetworkRestricted	%SystemRoot%\System32\umrdp.dll
+0xe57c70	278	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	UMPass	Microsoft UMPass Driver	N/A	\SystemRoot\system32\drivers\umpass.sys	-
+0xe56150	277	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	umbus	UMBus Enumerator Driver	N/A	system32\DRIVERS\umbus.sys	-
+0xe50b78	276	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	ulsata2	ulsata2	N/A	\SystemRoot\system32\drivers\ulsata2.sys	-
+0xe560b0	275	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	UlSata	UlSata	N/A	\SystemRoot\system32\drivers\ulsata.sys	-
+0xe56010	274	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	uliahci	uliahci	N/A	\SystemRoot\system32\drivers\uliahci.sys	-
+0xe55f70	273	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	uliagpkx	Uli AGP Bus Filter	N/A	\SystemRoot\system32\drivers\uliagpkx.sys	-
+0xe55ed0	272	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_WIN32_OWN_PROCESS|SERVICE_INTERACTIVE_PROCESS	UI0Detect	Interactive Services Detection	N/A	%SystemRoot%\system32\UI0Detect.exe	-
+0xe55e30	271	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_FILE_SYSTEM_DRIVER	udfs	udfs	N/A	system32\DRIVERS\udfs.sys	-
+0xe50ae0	270	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	uagp35	Microsoft AGPv3.5 Filter	N/A	\SystemRoot\system32\drivers\uagp35.sys	-
+0xe55d90	269	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	tunnel	Microsoft IPv6 Tunnel Miniport Adapter Driver	N/A	system32\DRIVERS\tunnel.sys	-
+0xe55cf0	268	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	tssecsrv	Terminal Services Security Filter Driver	N/A	System32\DRIVERS\tssecsrv.sys	-
+0xe55c50	267	3848	SERVICE_DEMAND_START	SERVICE_RUNNING	SERVICE_WIN32_OWN_PROCESS	TrustedInstaller	Windows Modules Installer	C:\Windows\servicing\TrustedInstaller.exe	%SystemRoot%\servicing\TrustedInstaller.exe	-
+0xe57ba8	266	1176	SERVICE_AUTO_START	SERVICE_RUNNING	SERVICE_WIN32_SHARE_PROCESS	TrkWks	Distributed Link Tracking Client	C:\Windows\System32\svchost.exe -k LocalSystemNetworkRestricted	%SystemRoot%\System32\svchost.exe -k LocalSystemNetworkRestricted	%SystemRoot%\System32\trkwks.dll
+0xe55bb0	265	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_WIN32_SHARE_PROCESS	THREADORDER	Thread Ordering Server	N/A	%SystemRoot%\system32\svchost.exe -k LocalService	%SystemRoot%\system32\mmcss.dll
+0xe57b00	264	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_WIN32_SHARE_PROCESS	Themes	Themes	N/A	%SystemRoot%\System32\svchost.exe -k netsvcs	%SystemRoot%\system32\shsvcs.dll
+0xe572d0	321	1024	SERVICE_AUTO_START	SERVICE_RUNNING	SERVICE_WIN32_SHARE_PROCESS	Winmgmt	Windows Management Instrumentation	C:\Windows\system32\svchost.exe -k netsvcs	%systemroot%\system32\svchost.exe -k netsvcs	%SystemRoot%\system32\wbem\WMIsvc.dll
+0xe572d0	320	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_WIN32_SHARE_PROCESS	-	WinHTTP Web Proxy Auto-Discovery Service	N/A	-	-
+0xe5bdb8	319	1680	SERVICE_AUTO_START	SERVICE_RUNNING	SERVICE_WIN32_SHARE_PROCESS	WerSvc	Windows Error Reporting Service	C:\Windows\System32\svchost.exe -k WerSvcGroup	%SystemRoot%\System32\svchost.exe -k WerSvcGroup	%SystemRoot%\System32\WerSvc.dll
+0xe57230	318	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_WIN32_SHARE_PROCESS	wercplsupport	Problem Reports and Solutions Control Panel Support	N/A	%SystemRoot%\System32\svchost.exe -k netsvcs	%SystemRoot%\System32\wercplsupport.dll
+0xe57e68	317	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_WIN32_SHARE_PROCESS	Wecsvc	Windows Event Collector	N/A	%SystemRoot%\system32\svchost.exe -k NetworkService	%SystemRoot%\system32\wecsvc.dll
+0xe57190	316	1176	SERVICE_DEMAND_START	SERVICE_RUNNING	SERVICE_WIN32_SHARE_PROCESS	WdiSystemHost	Diagnostic System Host	C:\Windows\System32\svchost.exe -k LocalSystemNetworkRestricted	%SystemRoot%\System32\svchost.exe -k LocalSystemNetworkRestricted	%SystemRoot%\system32\wdi.dll
+0xe57dc0	315	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_WIN32_SHARE_PROCESS	WdiServiceHost	Diagnostic Service Host	N/A	%SystemRoot%\System32\svchost.exe -k wdisvc	%SystemRoot%\system32\wdi.dll
+0xe5bd08	314	N/A	SERVICE_BOOT_START	SERVICE_RUNNING	SERVICE_KERNEL_DRIVER	Wdf01000	Kernel Mode Driver Frameworks service	\Driver\Wdf01000	system32\drivers\Wdf01000.sys	-
+0xe570f0	313	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	Wd	Microsoft Watchdog Timer Driver	N/A	\SystemRoot\system32\drivers\wd.sys	-
+0xe59ed0	312	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_WIN32_SHARE_PROCESS	WcsPlugInService	Windows Color System	N/A	%SystemRoot%\system32\svchost.exe -k wcssvc	%SystemRoot%\System32\WcsPlugInService.dll
+0xe5bc58	311	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_WIN32_SHARE_PROCESS	WAS	Windows Process Activation Service	N/A	%windir%\system32\svchost.exe -k iissvcs	%windir%\system32\inetsrv\iisw3adm.dll
+0xe59e38	310	N/A	SERVICE_SYSTEM_START	SERVICE_RUNNING	SERVICE_KERNEL_DRIVER	Wanarpv6	Remote Access IPv6 ARP Driver	\Driver\Wanarpv6	system32\DRIVERS\wanarp.sys	-
+0xe57050	309	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	Wanarp	Remote Access IP ARP Driver	N/A	system32\DRIVERS\wanarp.sys	-
+0xe56fb0	308	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	WacomPen	Wacom Serial Pen HID Driver	N/A	\SystemRoot\system32\drivers\wacompen.sys	-
+0xe56f10	307	1108	SERVICE_AUTO_START	SERVICE_RUNNING	SERVICE_WIN32_SHARE_PROCESS	W32Time	Windows Time	C:\Windows\system32\svchost.exe -k LocalService	%SystemRoot%\system32\svchost.exe -k LocalService	%systemroot%\system32\w32time.dll
+0xe56e70	306	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_WIN32_OWN_PROCESS	VSS	Volume Shadow Copy	N/A	%systemroot%\system32\vssvc.exe	-
+0xe59da0	305	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	vsmraid	vsmraid	N/A	\SystemRoot\system32\drivers\vsmraid.sys	-
+0xe56dd0	304	N/A	SERVICE_BOOT_START	SERVICE_RUNNING	SERVICE_KERNEL_DRIVER	volsnap	Storage volumes	\Driver\volsnap	system32\drivers\volsnap.sys	-
+0xe56d30	303	N/A	SERVICE_BOOT_START	SERVICE_RUNNING	SERVICE_KERNEL_DRIVER	volmgrx	Dynamic Volume Manager	\Driver\volmgrx	System32\drivers\volmgrx.sys	-
+0xe56c90	302	N/A	SERVICE_BOOT_START	SERVICE_RUNNING	SERVICE_KERNEL_DRIVER	volmgr	Volume Manager Driver	\Driver\volmgr	system32\drivers\volmgr.sys	-
+0xe56bf0	301	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	vmbus	vmbus	N/A	\SystemRoot\system32\drivers\vmbus.sys	-
+0xe59d08	300	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	viaide	viaide	N/A	\SystemRoot\system32\drivers\viaide.sys	-
+0xe56b50	299	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	ViaC7	VIA C7 Processor Driver	N/A	\SystemRoot\system32\drivers\viac7.sys	-
+0xe59c70	298	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	viaagp	VIA AGP Bus Filter	N/A	\SystemRoot\system32\drivers\viaagp.sys	-
+0xe56ab0	297	N/A	SERVICE_SYSTEM_START	SERVICE_RUNNING	SERVICE_KERNEL_DRIVER	VgaSave	VgaSave	\Driver\VgaSave	\SystemRoot\System32\drivers\vga.sys	-
+0xe56a10	296	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	vga	vga	N/A	system32\DRIVERS\vgapnp.sys	-
+0xe50d40	295	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_WIN32_OWN_PROCESS	vds	Virtual Disk	N/A	%SystemRoot%\System32\vds.exe	-
+0xe50ca8	294	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	VBoxVideo	VBoxVideo	N/A	system32\DRIVERS\VBoxVideo.sys	-
+0xe56970	293	N/A	SERVICE_SYSTEM_START	SERVICE_RUNNING	SERVICE_FILE_SYSTEM_DRIVER	VBoxSF	VirtualBox Shared Folders	\FileSystem\VBoxSF	system32\drivers\VBoxSF.sys	-
+0xe4df90	102	1024	SERVICE_AUTO_START	SERVICE_RUNNING	SERVICE_WIN32_SHARE_PROCESS	iphlpsvc	IP Helper	C:\Windows\system32\svchost.exe -k netsvcs	%SystemRoot%\System32\svchost.exe -k NetSvcs	%SystemRoot%\System32\iphlpsvc.dll
+0xe4df90	101	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	IpFilterDriver	IP Traffic Filter Driver	N/A	system32\DRIVERS\ipfltdrv.sys	-
+0xe51050	100	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_WIN32_SHARE_PROCESS	IPBusEnum	PnP-X IP Bus Enumerator	N/A	%SystemRoot%\system32\svchost.exe -k LocalSystemNetworkRestricted	%SystemRoot%\system32\ipbusenum.dll
+0xe4def0	99	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	ioatdma	Intel(R) QuickData Technology Device	N/A	\SystemRoot\system32\drivers\qd26032.sys	-
+0xe4de50	98	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	intelppm	Intel Processor Driver	N/A	system32\DRIVERS\intelppm.sys	-
+0xe4ddb0	97	N/A	SERVICE_BOOT_START	SERVICE_RUNNING	SERVICE_KERNEL_DRIVER	intelide	intelide	\Driver\intelide	system32\drivers\intelide.sys	-
+0xe54220	220	1024	SERVICE_AUTO_START	SERVICE_RUNNING	SERVICE_WIN32_SHARE_PROCESS	seclogon	Secondary Logon	C:\Windows\system32\svchost.exe -k netsvcs	%windir%\system32\svchost.exe -k netsvcs	%windir%\system32\seclogon.dll
+0xe54220	219	N/A	SERVICE_AUTO_START	SERVICE_RUNNING	SERVICE_KERNEL_DRIVER	secdrv	Security Driver	\Driver\secdrv	-	-
+0xe54180	218	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_WIN32_SHARE_PROCESS	SCPolicySvc	Smart Card Removal Policy	N/A	%SystemRoot%\system32\svchost.exe -k netsvcs	%SystemRoot%\System32\certprop.dll
+0xe503c0	214	620	SERVICE_AUTO_START	SERVICE_RUNNING	SERVICE_WIN32_SHARE_PROCESS	SamSs	Security Accounts Manager	C:\Windows\system32\lsass.exe	%SystemRoot%\system32\lsass.exe	-
+0xe503c0	213	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_WIN32_SHARE_PROCESS	sacsvr	Special Administration Console Helper	N/A	%SystemRoot%\System32\svchost.exe -k netsvcs	%SystemRoot%\system32\sacsvr.dll
+0xe53f00	212	N/A	SERVICE_BOOT_START	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	sacdrv	sacdrv	N/A	system32\DRIVERS\sacdrv.sys	-
+0xe53e60	211	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	s3cap	Microsoft Emulated S3 Device Cap Driver	N/A	\SystemRoot\system32\drivers\s3cap.sys	-
+0xe50328	210	N/A	SERVICE_AUTO_START	SERVICE_RUNNING	SERVICE_KERNEL_DRIVER	rspndr	Link-Layer Topology Discovery Responder	\Driver\rspndr	system32\DRIVERS\rspndr.sys	-
+0xe53dc0	209	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_WIN32_SHARE_PROCESS	RSoPProv	Resultant Set of Policy Provider	N/A	%SystemRoot%\system32\RSoPProv.exe	-
+0xe53100	115	1024	SERVICE_AUTO_START	SERVICE_RUNNING	SERVICE_WIN32_SHARE_PROCESS	LanmanServer	Server	C:\Windows\system32\svchost.exe -k netsvcs	%SystemRoot%\system32\svchost.exe -k netsvcs	%SystemRoot%\system32\srvsvc.dll
+0xe51c58	134	1352	SERVICE_AUTO_START	SERVICE_RUNNING	SERVICE_WIN32_SHARE_PROCESS	MpsSvc	Windows Firewall	C:\Windows\system32\svchost.exe -k LocalServiceNoNetwork	%SystemRoot%\system32\svchost.exe -k LocalServiceNoNetwork	%SystemRoot%\system32\mpssvc.dll
+0xe51c58	133	N/A	SERVICE_DEMAND_START	SERVICE_RUNNING	SERVICE_KERNEL_DRIVER	mpsdrv	Windows Firewall Authorization Driver	\Driver\mpsdrv	System32\drivers\mpsdrv.sys	-
+0xe51bb8	132	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	mpio	Microsoft Multi-Path Bus Driver	N/A	\SystemRoot\system32\drivers\mpio.sys	-
+0xe4f748	131	N/A	SERVICE_BOOT_START	SERVICE_RUNNING	SERVICE_KERNEL_DRIVER	mountmgr	Mount Point Manager	\Driver\mountmgr	System32\drivers\mountmgr.sys	-
+0xe51b18	130	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	mouhid	Mouse HID Driver	N/A	system32\DRIVERS\mouhid.sys	-
+0xe51a78	129	N/A	SERVICE_SYSTEM_START	SERVICE_RUNNING	SERVICE_KERNEL_DRIVER	mouclass	Mouse Class Driver	\Driver\mouclass	system32\DRIVERS\mouclass.sys	-
+0xe519d8	128	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	monitor	Microsoft Monitor Class Function Driver Service	N/A	system32\DRIVERS\monitor.sys	-
+0xe51938	127	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	Modem	Modem	N/A	system32\drivers\modem.sys	-
+0xe4f6b0	126	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_WIN32_SHARE_PROCESS	MMCSS	Multimedia Class Scheduler	N/A	%SystemRoot%\system32\svchost.exe -k netsvcs	%SystemRoot%\system32\mmcss.dll
+0xe4f618	125	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	MegaSR	MegaSR	N/A	\SystemRoot\system32\drivers\megasr.sys	-
+0xe51898	124	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	megasas	megasas	N/A	\SystemRoot\system32\drivers\megasas.sys	-
+0xe517f8	123	N/A	SERVICE_AUTO_START	SERVICE_RUNNING	SERVICE_FILE_SYSTEM_DRIVER	luafv	UAC File Virtualization	\FileSystem\luafv	\SystemRoot\system32\drivers\luafv.sys	-
+0xe4f580	122	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	LSI_SCSI	LSI_SCSI	N/A	\SystemRoot\system32\drivers\lsi_scsi.sys	-
+0xe51758	121	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	LSI_SAS	LSI_SAS	N/A	\SystemRoot\system32\drivers\lsi_sas.sys	-
+0xe516b8	120	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	LSI_FC	LSI_FC	N/A	\SystemRoot\system32\drivers\lsi_fc.sys	-
+0xe57230	319	1680	SERVICE_AUTO_START	SERVICE_RUNNING	SERVICE_WIN32_SHARE_PROCESS	WerSvc	Windows Error Reporting Service	C:\Windows\System32\svchost.exe -k WerSvcGroup	%SystemRoot%\System32\svchost.exe -k WerSvcGroup	%SystemRoot%\System32\WerSvc.dll
+0xe57230	318	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_WIN32_SHARE_PROCESS	wercplsupport	Problem Reports and Solutions Control Panel Support	N/A	%SystemRoot%\System32\svchost.exe -k netsvcs	%SystemRoot%\System32\wercplsupport.dll
+0xe57e68	317	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_WIN32_SHARE_PROCESS	Wecsvc	Windows Event Collector	N/A	%SystemRoot%\system32\svchost.exe -k NetworkService	%SystemRoot%\system32\wecsvc.dll
+0xe555b0	206	1568	SERVICE_AUTO_START	SERVICE_RUNNING	SERVICE_WIN32_SHARE_PROCESS	RemoteRegistry	Remote Registry	C:\Windows\system32\svchost.exe -k regsvc	%SystemRoot%\system32\svchost.exe -k regsvc	%SystemRoot%\system32\regsvc.dll
+0xe555b0	205	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_WIN32_SHARE_PROCESS	RemoteAccess	Routing and Remote Access	N/A	%SystemRoot%\System32\svchost.exe -k netsvcs	-
+0xe55508	204	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	RDPWD	RDP Winstation Driver	N/A	-	-
+0xe501f8	203	N/A	SERVICE_SYSTEM_START	SERVICE_RUNNING	SERVICE_KERNEL_DRIVER	RDPENCDD	RDP Encoder Mirror Driver	\Driver\RDPENCDD	system32\drivers\rdpencdd.sys	-
+0xe53c80	202	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	rdpdr	Terminal Server Device Redirector Driver	N/A	system32\DRIVERS\rdpdr.sys	-
+0xe50160	201	N/A	SERVICE_SYSTEM_START	SERVICE_RUNNING	SERVICE_KERNEL_DRIVER	RDPCDD	RDPCDD	\Driver\RDPCDD	System32\DRIVERS\RDPCDD.sys	-
+0xe53be0	200	N/A	SERVICE_SYSTEM_START	SERVICE_RUNNING	SERVICE_FILE_SYSTEM_DRIVER	rdbss	Redirected Buffering Sub Sysytem	\FileSystem\rdbss	system32\DRIVERS\rdbss.sys	-
+0xe500c8	199	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	RasSstp	WAN Miniport (SSTP)	N/A	system32\DRIVERS\rassstp.sys	-
+0xe53b40	198	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	RasPppoe	Remote Access PPPOE Driver	N/A	system32\DRIVERS\raspppoe.sys	-
+0xe4ccd0	58	1204	SERVICE_AUTO_START	SERVICE_RUNNING	SERVICE_WIN32_SHARE_PROCESS	Dnscache	DNS Client	C:\Windows\system32\svchost.exe -k NetworkService	%SystemRoot%\system32\svchost.exe -k NetworkService	%SystemRoot%\System32\dnsrslvr.dll
+0xe4ccd0	57	N/A	SERVICE_BOOT_START	SERVICE_RUNNING	SERVICE_KERNEL_DRIVER	disk	Disk Driver	\Driver\disk	system32\drivers\disk.sys	-
+0xe50c10	289	1176	SERVICE_AUTO_START	SERVICE_RUNNING	SERVICE_WIN32_SHARE_PROCESS	UxSms	Desktop Window Manager Session Manager	C:\Windows\System32\svchost.exe -k LocalSystemNetworkRestricted	%SystemRoot%\System32\svchost.exe -k LocalSystemNetworkRestricted	%SystemRoot%\System32\uxsms.dll
+0xe50c10	288	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	usbuhci	Microsoft USB Universal Host Controller Miniport Driver	N/A	system32\DRIVERS\usbuhci.sys	-
+0xe566f0	287	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	USBSTOR	USB Mass Storage Driver	N/A	\SystemRoot\system32\drivers\usbstor.sys	-
+0xe56650	286	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	usbprint	Microsoft USB PRINTER Class	N/A	\SystemRoot\system32\drivers\usbprint.sys	-
+0xe565b0	285	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	usbohci	Microsoft USB Open Host Controller Miniport Driver	N/A	system32\DRIVERS\usbohci.sys	-
+0xe56510	284	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	usbhub	USB2 Enabled Hub	N/A	system32\DRIVERS\usbhub.sys	-
+0xe56470	283	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	usbehci	Microsoft USB 2.0 Enhanced Host Controller Miniport Driver	N/A	system32\DRIVERS\usbehci.sys	-
+0xe563d0	282	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	usbcir	eHome Infrared Receiver (USBCIR)	N/A	\SystemRoot\system32\drivers\usbcir.sys	-
+0xe56330	281	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	usbccgp	Microsoft USB Generic Parent Driver	N/A	\SystemRoot\system32\drivers\usbccgp.sys	-
+0xe56290	280	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_WIN32_SHARE_PROCESS	upnphost	UPnP Device Host	N/A	%SystemRoot%\system32\svchost.exe -k LocalService	%SystemRoot%\System32\upnphost.dll
+0xe561f0	279	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_WIN32_SHARE_PROCESS	UmRdpService	Terminal Services UserMode Port Redirector	N/A	%SystemRoot%\System32\svchost.exe -k LocalSystemNetworkRestricted	%SystemRoot%\System32\umrdp.dll
+0xe57c70	278	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	UMPass	Microsoft UMPass Driver	N/A	\SystemRoot\system32\drivers\umpass.sys	-
+0xe56150	277	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	umbus	UMBus Enumerator Driver	N/A	system32\DRIVERS\umbus.sys	-
+0xe50b78	276	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	ulsata2	ulsata2	N/A	\SystemRoot\system32\drivers\ulsata2.sys	-
+0xe560b0	275	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	UlSata	UlSata	N/A	\SystemRoot\system32\drivers\ulsata.sys	-
+0xe56010	274	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	uliahci	uliahci	N/A	\SystemRoot\system32\drivers\uliahci.sys	-
+0xe55f70	273	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	uliagpkx	Uli AGP Bus Filter	N/A	\SystemRoot\system32\drivers\uliagpkx.sys	-
+0xe55ed0	272	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_WIN32_OWN_PROCESS|SERVICE_INTERACTIVE_PROCESS	UI0Detect	Interactive Services Detection	N/A	%SystemRoot%\system32\UI0Detect.exe	-
+0xe55e30	271	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_FILE_SYSTEM_DRIVER	udfs	udfs	N/A	system32\DRIVERS\udfs.sys	-
+0xe50ae0	270	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	uagp35	Microsoft AGPv3.5 Filter	N/A	\SystemRoot\system32\drivers\uagp35.sys	-
+0xe55d90	269	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	tunnel	Microsoft IPv6 Tunnel Miniport Adapter Driver	N/A	system32\DRIVERS\tunnel.sys	-
+0xe55cf0	268	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	tssecsrv	Terminal Services Security Filter Driver	N/A	System32\DRIVERS\tssecsrv.sys	-
+0xe50458	221	1024	SERVICE_AUTO_START	SERVICE_RUNNING	SERVICE_WIN32_SHARE_PROCESS	SENS	System Event Notification Service	C:\Windows\system32\svchost.exe -k netsvcs	%SystemRoot%\system32\svchost.exe -k netsvcs	%SystemRoot%\System32\sens.dll
+0xe504f0	235	1040	SERVICE_AUTO_START	SERVICE_RUNNING	SERVICE_WIN32_OWN_PROCESS	slsvc	Software Licensing	C:\Windows\system32\SLsvc.exe	%SystemRoot%\system32\SLsvc.exe	-
+0xe504f0	234	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	SiSRaid4	SiSRaid4	N/A	\SystemRoot\system32\drivers\sisraid4.sys	-
+0xe54860	233	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	SiSRaid2	SiSRaid2	N/A	\SystemRoot\system32\drivers\sisraid2.sys	-
+0xe547c0	232	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	sisagp	SIS AGP Bus Filter	N/A	\SystemRoot\system32\drivers\sisagp.sys	-
+0xe4fdd0	168	1108	SERVICE_AUTO_START	SERVICE_RUNNING	SERVICE_WIN32_SHARE_PROCESS	nsi	Network Store Interface Service	C:\Windows\system32\svchost.exe -k LocalService	%systemroot%\system32\svchost.exe -k LocalService	%systemroot%\system32\nsisvc.dll
+0xe4fdd0	167	N/A	SERVICE_SYSTEM_START	SERVICE_RUNNING	SERVICE_FILE_SYSTEM_DRIVER	Npfs	Npfs	\FileSystem\Npfs	-	-
+0xe57d18	292	836	SERVICE_AUTO_START	SERVICE_RUNNING	SERVICE_WIN32_OWN_PROCESS	VBoxService	VirtualBox Guest Additions Service	system32\VBoxService.exe	system32\VBoxService.exe	-
+0xe57d18	291	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	VBoxMouse	VirtualBox Guest Mouse Service	N/A	system32\DRIVERS\VBoxMouse.sys	-
+0xe56830	290	N/A	SERVICE_BOOT_START	SERVICE_RUNNING	SERVICE_KERNEL_DRIVER	VBoxGuest	VirtualBox Guest Driver	\Driver\VBoxGuest	system32\DRIVERS\VBoxGuest.sys	-
+0xe549a0	240	1476	SERVICE_AUTO_START	SERVICE_RUNNING	SERVICE_WIN32_OWN_PROCESS|SERVICE_INTERACTIVE_PROCESS	Spooler	Print Spooler	C:\Windows\System32\spoolsv.exe	%SystemRoot%\System32\spoolsv.exe	-
+0xe549a0	239	N/A	SERVICE_BOOT_START	SERVICE_RUNNING	SERVICE_KERNEL_DRIVER	spldr	Security Processor Loader Driver	\Driver\spldr	-	-
+0xe50620	238	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_WIN32_OWN_PROCESS	SNMPTRAP	SNMP Trap	N/A	%SystemRoot%\System32\snmptrap.exe	-
+0xe54900	237	N/A	SERVICE_SYSTEM_START	SERVICE_RUNNING	SERVICE_KERNEL_DRIVER	Smb	Message-oriented TCP/IP and TCP/IPv6 Protocol (SMB session)	\Driver\Smb	system32\DRIVERS\smb.sys	-
+0xe4dc70	96	1024	SERVICE_AUTO_START	SERVICE_RUNNING	SERVICE_WIN32_SHARE_PROCESS	IKEEXT	IKE and AuthIP IPsec Keying Modules	C:\Windows\system32\svchost.exe -k netsvcs	%systemroot%\system32\svchost.exe -k netsvcs	%SystemRoot%\System32\ikeext.dll
+0xe4dc70	95	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	iirsp	iirsp	N/A	\SystemRoot\system32\drivers\iirsp.sys	-
+0xe4f3b8	94	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_WIN32_SHARE_PROCESS	idsvc	Windows CardSpace	N/A	"%systemroot%\Microsoft.NET\Framework\v3.0\Windows Communication Foundation\infocard.exe"	-
+0xe4f320	93	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	iaStorV	Intel RAID Controller Vista	N/A	\SystemRoot\system32\drivers\iastorv.sys	-
+0xe4dbd0	92	N/A	SERVICE_SYSTEM_START	SERVICE_RUNNING	SERVICE_KERNEL_DRIVER	i8042prt	i8042 Keyboard and PS/2 Mouse Port Driver	\Driver\i8042prt	system32\DRIVERS\i8042prt.sys	-
+0xe4db30	91	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	i2omp	i2omp	N/A	\SystemRoot\system32\drivers\i2omp.sys	-
+0xe4f288	90	N/A	SERVICE_DEMAND_START	SERVICE_RUNNING	SERVICE_KERNEL_DRIVER	HTTP	HTTP	\Driver\HTTP	system32\drivers\HTTP.sys	-
+0xe4f1f0	89	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	HpCISSs	HpCISSs	N/A	\SystemRoot\system32\drivers\hpcisss.sys	-
+0xe4da90	88	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_WIN32_SHARE_PROCESS	hkmsvc	Health Key and Certificate Management	N/A	%SystemRoot%\System32\svchost.exe -k netsvcs	-
+0xe4d9f0	87	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	HidUsb	Microsoft HID Class Driver	N/A	system32\DRIVERS\hidusb.sys	-
+0xe4d950	86	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_WIN32_SHARE_PROCESS	hidserv	Human Interface Device Access	N/A	%SystemRoot%\system32\svchost.exe -k LocalSystemNetworkRestricted	%SystemRoot%\system32\hidserv.dll
+0xe4d8b0	85	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	HidIr	Microsoft Infrared HID Driver	N/A	\SystemRoot\system32\drivers\hidir.sys	-
+0xe4f158	84	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	HidBth	Microsoft Bluetooth HID Miniport	N/A	\SystemRoot\system32\drivers\hidbth.sys	-
+0xe4d810	83	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	HDAudBus	Microsoft UAA Bus Driver for High Definition Audio	N/A	system32\DRIVERS\HDAudBus.sys	-
+0xe4d770	82	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	HdAudAddService	Microsoft 1.1 UAA Function Driver for High Definition Audio Service	N/A	system32\drivers\HdAudio.sys	-
+0xe55900	231	1024	SERVICE_AUTO_START	SERVICE_RUNNING	SERVICE_WIN32_SHARE_PROCESS	ShellHWDetection	Shell Hardware Detection	C:\Windows\system32\svchost.exe -k netsvcs	%SystemRoot%\System32\svchost.exe -k netsvcs	%SystemRoot%\System32\shsvcs.dll
+0xe55900	230	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_WIN32_SHARE_PROCESS	SharedAccess	Internet Connection Sharing (ICS)	N/A	%SystemRoot%\System32\svchost.exe -k netsvcs	%SystemRoot%\System32\ipnathlp.dll
+0xe55858	229	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	sfloppy	High-Capacity Floppy Disk Drive	N/A	\SystemRoot\system32\drivers\sfloppy.sys	-
+0xe54680	228	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	sffp_sd	SFF Storage Protocol Driver for SDBus	N/A	\SystemRoot\system32\drivers\sffp_sd.sys	-
+0xe545e0	227	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	sffp_mmc	SFF Storage Protocol Driver for MMC	N/A	\SystemRoot\system32\drivers\sffp_mmc.sys	-
+0xe54540	226	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	sffdisk	SFF Storage Class Driver	N/A	\SystemRoot\system32\drivers\sffdisk.sys	-
+0xe544a0	225	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_WIN32_SHARE_PROCESS	SessionEnv	Terminal Services Configuration	N/A	%SystemRoot%\System32\svchost.exe -k netsvcs	-
+0xe557b0	224	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	sermouse	Serial Mouse Driver	N/A	\SystemRoot\system32\drivers\sermouse.sys	-
+0xe54400	223	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	Serial	Serial Port Driver	N/A	\SystemRoot\system32\drivers\serial.sys	-
+0xe54360	222	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	Serenum	Serenum Filter Driver	N/A	\SystemRoot\system32\drivers\serenum.sys	-
+0xe4cc30	51	1204	SERVICE_AUTO_START	SERVICE_RUNNING	SERVICE_WIN32_SHARE_PROCESS	CryptSvc	Cryptographic Services	C:\Windows\system32\svchost.exe -k NetworkService	%SystemRoot%\system32\svchost.exe -k NetworkService	%SystemRoot%\system32\cryptsvc.dll
+0xe4cc30	50	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	Crusoe	Transmeta Crusoe Processor Driver	N/A	\SystemRoot\system32\drivers\crusoe.sys	-
+0xe4cb90	49	N/A	SERVICE_BOOT_START	SERVICE_RUNNING	SERVICE_KERNEL_DRIVER	crcdisk	Crcdisk Filter Driver	\Driver\crcdisk	system32\drivers\crcdisk.sys	-
+0xe4caf0	48	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_WIN32_OWN_PROCESS	COMSysApp	COM+ System Application	N/A	%SystemRoot%\system32\dllhost.exe /Processid:{02D4B3F1-FD88-11D1-960D-00805FC79235}	-
+0xe4ca50	47	N/A	SERVICE_BOOT_START	SERVICE_RUNNING	SERVICE_KERNEL_DRIVER	Compbatt	Microsoft Composite Battery Driver	\Driver\Compbatt	system32\DRIVERS\compbatt.sys	-
+0xe4c9b0	46	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	cmdide	cmdide	N/A	\SystemRoot\system32\drivers\cmdide.sys	-
+0xe4c910	45	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	CmBatt	Microsoft AC Adapter Driver	N/A	system32\DRIVERS\CmBatt.sys	-
+0xe4c870	44	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_WIN32_OWN_PROCESS	clr_optimization_v2.0.50727_32	Microsoft .NET Framework NGEN v2.0.50727_X86	N/A	%systemroot%\Microsoft.NET\Framework\v2.0.50727\mscorsvw.exe	-
+0xe4e9c8	43	N/A	SERVICE_BOOT_START	SERVICE_RUNNING	SERVICE_KERNEL_DRIVER	CLFS	Common Log (CLFS)	\Driver\CLFS	System32\CLFS.sys	-
+0xe4e930	42	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	circlass	Consumer IR Devices	N/A	\SystemRoot\system32\drivers\circlass.sys	-
+0xe4c7d0	41	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_WIN32_SHARE_PROCESS	CertPropSvc	Certificate Propagation	N/A	%SystemRoot%\system32\svchost.exe -k netsvcs	%SystemRoot%\System32\certprop.dll
+0xe4e888	40	N/A	SERVICE_SYSTEM_START	SERVICE_RUNNING	SERVICE_KERNEL_DRIVER	cdrom	CD-ROM Driver	\Driver\cdrom	system32\DRIVERS\cdrom.sys	-
+0xe4e7f0	39	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_FILE_SYSTEM_DRIVER	cdfs	CD/DVD File System Reader	N/A	system32\DRIVERS\cdfs.sys	-
+0xe4e758	38	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	BTHMODEM	Bluetooth Serial Communications Driver	N/A	\SystemRoot\system32\drivers\bthmodem.sys	-
+0xe4c730	37	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	BrUsbSer	Brother MFC USB Serial WDM Driver	N/A	\SystemRoot\system32\drivers\brusbser.sys	-
+0xe4c690	36	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	BrUsbMdm	Brother MFC USB Fax Only Modem	N/A	\SystemRoot\system32\drivers\brusbmdm.sys	-
+0xe4c5f0	35	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	BrSerWdm	Brother WDM Serial driver	N/A	\SystemRoot\system32\drivers\brserwdm.sys	-
+0xe4c550	34	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	Brserid	Brother MFC Serial Port Interface Driver (WDM)	N/A	\SystemRoot\system32\drivers\brserid.sys	-
+0xe4c4b0	33	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_WIN32_SHARE_PROCESS	Browser	Computer Browser	N/A	%SystemRoot%\System32\svchost.exe -k netsvcs	%SystemRoot%\System32\browser.dll
+0xe4c410	32	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	BrFiltUp	Brother USB Mass-Storage Upper Filter Driver	N/A	\SystemRoot\system32\drivers\brfiltup.sys	-
+0xe4c370	31	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	BrFiltLo	Brother USB Mass-Storage Lower Filter Driver	N/A	\SystemRoot\system32\drivers\brfiltlo.sys	-
+0xe4c2b8	30	N/A	SERVICE_DEMAND_START	SERVICE_RUNNING	SERVICE_FILE_SYSTEM_DRIVER	bowser	bowser	\FileSystem\bowser	system32\DRIVERS\bowser.sys	-
+0xe419c0	29	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	blbdrive	blbdrive	N/A	\SystemRoot\system32\drivers\blbdrive.sys	-
+0xe5bdb8	320	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_WIN32_SHARE_PROCESS	-	WinHTTP Web Proxy Auto-Discovery Service	N/A	-	-
+0xe41618	24	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_WIN32_SHARE_PROCESS	Audiosrv	Windows Audio	N/A	%SystemRoot%\System32\svchost.exe -k LocalServiceNetworkRestricted	%SystemRoot%\System32\Audiosrv.dll
+0xe41618	23	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_WIN32_SHARE_PROCESS	AudioEndpointBuilder	Windows Audio Endpoint Builder	N/A	%SystemRoot%\System32\svchost.exe -k LocalSystemNetworkRestricted	%SystemRoot%\System32\Audiosrv.dll
+0xe41560	22	N/A	SERVICE_BOOT_START	SERVICE_RUNNING	SERVICE_KERNEL_DRIVER	atapi	IDE Channel	\Driver\atapi	system32\drivers\atapi.sys	-
+0xe414c8	21	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	AsyncMac	RAS Asynchronous Media Driver	N/A	system32\DRIVERS\asyncmac.sys	-
+0xe41428	20	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	arcsas	arcsas	N/A	\SystemRoot\system32\drivers\arcsas.sys	-
+0xe41388	19	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	arc	arc	N/A	\SystemRoot\system32\drivers\arc.sys	-
+0xe412f0	18	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_WIN32_SHARE_PROCESS	AppMgmt	Application Management	N/A	%SystemRoot%\system32\svchost.exe -k netsvcs	%SystemRoot%\System32\appmgmts.dll
+0xe41250	17	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_WIN32_SHARE_PROCESS	Appinfo	Application Information	N/A	%SystemRoot%\system32\svchost.exe -k netsvcs	%SystemRoot%\System32\appinfo.dll
+0xe52838	162	1176	SERVICE_DEMAND_START	SERVICE_RUNNING	SERVICE_WIN32_SHARE_PROCESS	Netman	Network Connections	C:\Windows\System32\svchost.exe -k LocalSystemNetworkRestricted	%SystemRoot%\System32\svchost.exe -k LocalSystemNetworkRestricted	%SystemRoot%\System32\netman.dll
+0xe52838	161	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_WIN32_SHARE_PROCESS	Netlogon	Netlogon	N/A	%systemroot%\system32\lsass.exe	-
+0xe52798	160	N/A	SERVICE_SYSTEM_START	SERVICE_RUNNING	SERVICE_KERNEL_DRIVER	NetBT	NetBT	\Driver\NetBT	System32\DRIVERS\netbt.sys	-
+0xe4fca0	159	N/A	SERVICE_SYSTEM_START	SERVICE_RUNNING	SERVICE_FILE_SYSTEM_DRIVER	NetBIOS	NetBIOS Interface	\FileSystem\NetBIOS	system32\DRIVERS\netbios.sys	-
+0xe526f8	158	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	NDProxy	NDIS Proxy	N/A	-	-
+0xe52658	157	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	NdisWan	Remote Access NDIS WAN Driver	N/A	system32\DRIVERS\ndiswan.sys	-
+0xe525b8	156	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	Ndisuio	NDIS Usermode I/O Protocol	N/A	system32\DRIVERS\ndisuio.sys	-
+0xe52518	155	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	NdisTapi	Remote Access NDIS TAPI Driver	N/A	system32\DRIVERS\ndistapi.sys	-
+0xe52478	154	N/A	SERVICE_BOOT_START	SERVICE_RUNNING	SERVICE_KERNEL_DRIVER	NDIS	NDIS System Driver	\Driver\NDIS	system32\drivers\ndis.sys	-
+0xe4fc08	153	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_WIN32_SHARE_PROCESS	napagent	Network Access Protection Agent	N/A	%SystemRoot%\System32\svchost.exe -k NetworkService	-
+0xe523d8	152	N/A	SERVICE_BOOT_START	SERVICE_RUNNING	SERVICE_FILE_SYSTEM_DRIVER	Mup	Mup	\FileSystem\Mup	System32\Drivers\mup.sys	-
+0xe4fb70	151	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	MSTEE	Microsoft Streaming Tee/Sink-to-Sink Converter	N/A	system32\drivers\MSTEE.sys	-
+0xe4fad8	150	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	mssmbios	Microsoft System Management BIOS Driver	N/A	system32\DRIVERS\mssmbios.sys	-
+0xe52338	149	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	MsRPC	MsRPC	N/A	-	-
+0xe4fa40	148	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	MSPQM	Microsoft Streaming Quality Manager Proxy	N/A	system32\drivers\MSPQM.sys	-
+0xe4f9a8	147	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	MSPCLOCK	Microsoft Streaming Clock Proxy	N/A	system32\drivers\MSPCLOCK.sys	-
+0xe52298	146	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	MSKSSRV	Microsoft Streaming Service Proxy	N/A	system32\drivers\MSKSSRV.sys	-
+0xe521f8	145	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_WIN32_OWN_PROCESS	msiserver	Windows Installer	N/A	%systemroot%\system32\msiexec /V	-
+0xe52158	144	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_WIN32_SHARE_PROCESS	MSiSCSI	Microsoft iSCSI Initiator Service	N/A	%systemroot%\system32\svchost.exe -k netsvcs	%systemroot%\system32\iscsiexe.dll
+0xe520b8	143	N/A	SERVICE_BOOT_START	SERVICE_RUNNING	SERVICE_KERNEL_DRIVER	msisadrv	ISA/EISA Class Driver	\Driver\msisadrv	system32\drivers\msisadrv.sys	-
+0xe52018	142	N/A	SERVICE_SYSTEM_START	SERVICE_RUNNING	SERVICE_FILE_SYSTEM_DRIVER	Msfs	Msfs	\FileSystem\Msfs	-	-
+0xe523d8	153	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_WIN32_SHARE_PROCESS	napagent	Network Access Protection Agent	N/A	%SystemRoot%\System32\svchost.exe -k NetworkService	-
+0xe523d8	152	N/A	SERVICE_BOOT_START	SERVICE_RUNNING	SERVICE_FILE_SYSTEM_DRIVER	Mup	Mup	\FileSystem\Mup	System32\Drivers\mup.sys	-
+0xe4fb70	151	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	MSTEE	Microsoft Streaming Tee/Sink-to-Sink Converter	N/A	system32\drivers\MSTEE.sys	-
+0xe4fad8	150	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	mssmbios	Microsoft System Management BIOS Driver	N/A	system32\DRIVERS\mssmbios.sys	-
+0xe52338	149	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	MsRPC	MsRPC	N/A	-	-
+0xe4fa40	148	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	MSPQM	Microsoft Streaming Quality Manager Proxy	N/A	system32\drivers\MSPQM.sys	-
+0xe4f9a8	147	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	MSPCLOCK	Microsoft Streaming Clock Proxy	N/A	system32\drivers\MSPCLOCK.sys	-
+0xe52298	146	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	MSKSSRV	Microsoft Streaming Service Proxy	N/A	system32\drivers\MSKSSRV.sys	-
+0xe521f8	145	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_WIN32_OWN_PROCESS	msiserver	Windows Installer	N/A	%systemroot%\system32\msiexec /V	-
+0xe52158	144	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_WIN32_SHARE_PROCESS	MSiSCSI	Microsoft iSCSI Initiator Service	N/A	%systemroot%\system32\svchost.exe -k netsvcs	%systemroot%\system32\iscsiexe.dll
+0xe520b8	143	N/A	SERVICE_BOOT_START	SERVICE_RUNNING	SERVICE_KERNEL_DRIVER	msisadrv	ISA/EISA Class Driver	\Driver\msisadrv	system32\drivers\msisadrv.sys	-
+0xe52018	142	N/A	SERVICE_SYSTEM_START	SERVICE_RUNNING	SERVICE_FILE_SYSTEM_DRIVER	Msfs	Msfs	\FileSystem\Msfs	-	-
+0xe57730	330	N/A	SERVICE_DEMAND_START	SERVICE_RUNNING	SERVICE_KERNEL_DRIVER	ad_driver	AccessData Driver	\Driver\ad_driver	\??\C:\Users\ADMINI~1\AppData\Local\Temp\ad_driver.sys	-
+0xe57730	328	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_WIN32_SHARE_PROCESS	wudfsvc	Windows Driver Foundation - User-mode Driver Framework	N/A	%SystemRoot%\system32\svchost.exe -k LocalSystemNetworkRestricted	%SystemRoot%\System32\WUDFSvc.dll
+0xe575f0	327	1024	SERVICE_AUTO_START	SERVICE_RUNNING	SERVICE_WIN32_SHARE_PROCESS	wuauserv	Windows Update	C:\Windows\system32\svchost.exe -k netsvcs	%systemroot%\system32\svchost.exe -k netsvcs	%systemroot%\system32\wuaueng.dll
+0xe57550	326	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	ws2ifsl	Winsock IFS driver	N/A	\SystemRoot\system32\drivers\ws2ifsl.sys	-
+0xe574b0	325	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_WIN32_SHARE_PROCESS	WPDBusEnum	Portable Device Enumerator Service	N/A	%SystemRoot%\system32\svchost.exe -k LocalSystemNetworkRestricted	%SystemRoot%\system32\wpdbusenum.dll
+0xe57f10	324	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_WIN32_OWN_PROCESS	wmiApSrv	WMI Performance Adapter	N/A	%systemroot%\system32\wbem\WmiApSrv.exe	-
+0xe57410	323	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	WmiAcpi	Microsoft Windows Management Interface for ACPI	N/A	\SystemRoot\system32\drivers\wmiacpi.sys	-
+0xe57370	322	1204	SERVICE_AUTO_START	SERVICE_RUNNING	SERVICE_WIN32_SHARE_PROCESS	WinRM	Windows Remote Management (WS-Management)	C:\Windows\system32\svchost.exe -k NetworkService	%SystemRoot%\System32\svchost.exe -k NetworkService	%SystemRoot%\system32\WsmSvc.dll
+0xe59f68	321	1024	SERVICE_AUTO_START	SERVICE_RUNNING	SERVICE_WIN32_SHARE_PROCESS	Winmgmt	Windows Management Instrumentation	C:\Windows\system32\svchost.exe -k netsvcs	%systemroot%\system32\svchost.exe -k netsvcs	%SystemRoot%\system32\wbem\WMIsvc.dll
+0xe572d0	320	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_WIN32_SHARE_PROCESS	-	WinHTTP Web Proxy Auto-Discovery Service	N/A	-	-
+0xe57dc0	316	1176	SERVICE_DEMAND_START	SERVICE_RUNNING	SERVICE_WIN32_SHARE_PROCESS	WdiSystemHost	Diagnostic System Host	C:\Windows\System32\svchost.exe -k LocalSystemNetworkRestricted	%SystemRoot%\System32\svchost.exe -k LocalSystemNetworkRestricted	%SystemRoot%\system32\wdi.dll
+0xe57dc0	315	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_WIN32_SHARE_PROCESS	WdiServiceHost	Diagnostic Service Host	N/A	%SystemRoot%\System32\svchost.exe -k wdisvc	%SystemRoot%\system32\wdi.dll
+0xe5bd08	314	N/A	SERVICE_BOOT_START	SERVICE_RUNNING	SERVICE_KERNEL_DRIVER	Wdf01000	Kernel Mode Driver Frameworks service	\Driver\Wdf01000	system32\drivers\Wdf01000.sys	-
+0xe570f0	313	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	Wd	Microsoft Watchdog Timer Driver	N/A	\SystemRoot\system32\drivers\wd.sys	-
+0xe59ed0	312	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_WIN32_SHARE_PROCESS	WcsPlugInService	Windows Color System	N/A	%SystemRoot%\system32\svchost.exe -k wcssvc	%SystemRoot%\System32\WcsPlugInService.dll
+0xe5bc58	311	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_WIN32_SHARE_PROCESS	WAS	Windows Process Activation Service	N/A	%windir%\system32\svchost.exe -k iissvcs	%windir%\system32\inetsrv\iisw3adm.dll
+0xe59e38	310	N/A	SERVICE_SYSTEM_START	SERVICE_RUNNING	SERVICE_KERNEL_DRIVER	Wanarpv6	Remote Access IPv6 ARP Driver	\Driver\Wanarpv6	system32\DRIVERS\wanarp.sys	-
+0xe57050	309	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	Wanarp	Remote Access IP ARP Driver	N/A	system32\DRIVERS\wanarp.sys	-
+0xe56fb0	308	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	WacomPen	Wacom Serial Pen HID Driver	N/A	\SystemRoot\system32\drivers\wacompen.sys	-
+0xe4d310	73	1108	SERVICE_DEMAND_START	SERVICE_RUNNING	SERVICE_WIN32_SHARE_PROCESS	fdPHost	Function Discovery Provider Host	C:\Windows\system32\svchost.exe -k LocalService	%SystemRoot%\system32\svchost.exe -k LocalService	%SystemRoot%\system32\fdPHost.dll
+0xe4d310	72	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	fdc	Floppy Disk Controller Driver	N/A	system32\DRIVERS\fdc.sys	-
+0xe4f028	71	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_WIN32_SHARE_PROCESS	FCRegSvc	Microsoft Fibre Channel Platform Registration Service	N/A	%systemroot%\system32\svchost.exe -k LocalServiceNetworkRestricted	%systemroot%\system32\FCRegSvc.dll
+0xe4d270	70	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_FILE_SYSTEM_DRIVER	fastfat	FAT12/16/32 File System Driver	N/A	-	-
+0xe4d1d0	69	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_FILE_SYSTEM_DRIVER	exfat	exFAT File System Driver	N/A	-	-
+0xe53a00	197	1024	SERVICE_DEMAND_START	SERVICE_RUNNING	SERVICE_WIN32_SHARE_PROCESS	RasMan	Remote Access Connection Manager	C:\Windows\system32\svchost.exe -k netsvcs	%SystemRoot%\System32\svchost.exe -k netsvcs	%SystemRoot%\System32\rasmans.dll
+0xe53a00	196	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	Rasl2tp	WAN Miniport (L2TP)	N/A	system32\DRIVERS\rasl2tp.sys	-
+0xe53960	195	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_WIN32_SHARE_PROCESS	RasAuto	Remote Access Auto Connection Manager	N/A	%SystemRoot%\System32\svchost.exe -k netsvcs	%SystemRoot%\System32\rasauto.dll
+0xe538c0	194	N/A	SERVICE_SYSTEM_START	SERVICE_RUNNING	SERVICE_KERNEL_DRIVER	RasAcd	Remote Access Auto Connection Driver	\Driver\RasAcd	System32\DRIVERS\rasacd.sys	-
+0xe53820	193	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	ql40xx	QLogic iSCSI Miniport Driver	N/A	\SystemRoot\system32\drivers\ql40xx.sys	-
+0xe53780	192	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	ql2300	QLogic Fibre Channel Miniport Driver	N/A	\SystemRoot\system32\drivers\ql2300.sys	-
+0xe536e0	191	N/A	SERVICE_SYSTEM_START	SERVICE_RUNNING	SERVICE_KERNEL_DRIVER	PSched	QoS Packet Scheduler	\Driver\PSched	system32\DRIVERS\pacer.sys	-
+0xe53640	190	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_WIN32_SHARE_PROCESS	ProtectedStorage	Protected Storage	N/A	%SystemRoot%\system32\lsass.exe	-
+0xe55080	254	2424	SERVICE_DEMAND_START	SERVICE_RUNNING	SERVICE_WIN32_OWN_PROCESS	TapiSrv	Telephony	C:\Windows\System32\svchost.exe -k tapisrv	%SystemRoot%\System32\svchost.exe -k tapisrv	%SystemRoot%\System32\tapisrv.dll
+0xe55080	253	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_WIN32_SHARE_PROCESS	SysMain	Superfetch	N/A	%systemroot%\system32\svchost.exe -k LocalSystemNetworkRestricted	%systemroot%\system32\sysmain.dll
+0xe54fe0	252	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	Sym_u3	Sym_u3	N/A	\SystemRoot\system32\drivers\sym_u3.sys	-
+0xe54f40	251	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	Sym_hi	Sym_hi	N/A	\SystemRoot\system32\drivers\sym_hi.sys	-
+0xe54ea0	250	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	Symc8xx	Symc8xx	N/A	\SystemRoot\system32\drivers\symc8xx.sys	-
+0xe54e00	249	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_WIN32_OWN_PROCESS	swprv	Microsoft Software Shadow Copy Provider	N/A	%SystemRoot%\System32\svchost.exe -k swprv	%Systemroot%\System32\swprv.dll
+0xe507e8	248	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	swenum	Software Bus Driver	N/A	system32\DRIVERS\swenum.sys	-
+0xe54d60	247	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	storvsc	storvsc	N/A	\SystemRoot\system32\drivers\storvsc.sys	-
+0xe54cc0	246	N/A	SERVICE_BOOT_START	SERVICE_RUNNING	SERVICE_KERNEL_DRIVER	storflt	Disk VMBUS Acceleration Filter Driver	\Driver\storflt	system32\drivers\storflt.sys	-
+0xe523d8	153	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_WIN32_SHARE_PROCESS	napagent	Network Access Protection Agent	N/A	%SystemRoot%\System32\svchost.exe -k NetworkService	-
+0xe523d8	152	N/A	SERVICE_BOOT_START	SERVICE_RUNNING	SERVICE_FILE_SYSTEM_DRIVER	Mup	Mup	\FileSystem\Mup	System32\Drivers\mup.sys	-
+0xe4fb70	151	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	MSTEE	Microsoft Streaming Tee/Sink-to-Sink Converter	N/A	system32\drivers\MSTEE.sys	-
+0xe4fad8	150	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	mssmbios	Microsoft System Management BIOS Driver	N/A	system32\DRIVERS\mssmbios.sys	-
+0xe52338	149	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	MsRPC	MsRPC	N/A	-	-
+0xe4fa40	148	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	MSPQM	Microsoft Streaming Quality Manager Proxy	N/A	system32\drivers\MSPQM.sys	-
+0xe4f9a8	147	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	MSPCLOCK	Microsoft Streaming Clock Proxy	N/A	system32\drivers\MSPCLOCK.sys	-
+0xe52298	146	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	MSKSSRV	Microsoft Streaming Service Proxy	N/A	system32\drivers\MSKSSRV.sys	-
+0xe521f8	145	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_WIN32_OWN_PROCESS	msiserver	Windows Installer	N/A	%systemroot%\system32\msiexec /V	-
+0xe52158	144	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_WIN32_SHARE_PROCESS	MSiSCSI	Microsoft iSCSI Initiator Service	N/A	%systemroot%\system32\svchost.exe -k netsvcs	%systemroot%\system32\iscsiexe.dll
+0xe520b8	143	N/A	SERVICE_BOOT_START	SERVICE_RUNNING	SERVICE_KERNEL_DRIVER	msisadrv	ISA/EISA Class Driver	\Driver\msisadrv	system32\drivers\msisadrv.sys	-
+0xe52018	142	N/A	SERVICE_SYSTEM_START	SERVICE_RUNNING	SERVICE_FILE_SYSTEM_DRIVER	Msfs	Msfs	\FileSystem\Msfs	-	-
+0xe4f4e8	114	1204	SERVICE_AUTO_START	SERVICE_RUNNING	SERVICE_WIN32_SHARE_PROCESS	KtmRm	KtmRm for Distributed Transaction Coordinator	C:\Windows\system32\svchost.exe -k NetworkService	%SystemRoot%\System32\svchost.exe -k NetworkService	%systemroot%\system32\msdtckrm.dll
+0xe4f4e8	113	N/A	SERVICE_BOOT_START	SERVICE_RUNNING	SERVICE_KERNEL_DRIVER	KSecDD	KSecDD	\Driver\KSecDD	System32\Drivers\ksecdd.sys	-
+0xe51398	112	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_WIN32_SHARE_PROCESS	KeyIso	CNG Key Isolation	N/A	%SystemRoot%\system32\lsass.exe	-
+0xe512f8	111	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	kbdhid	Keyboard HID Driver	N/A	\SystemRoot\system32\drivers\kbdhid.sys	-
+0xe51258	110	N/A	SERVICE_SYSTEM_START	SERVICE_RUNNING	SERVICE_KERNEL_DRIVER	kbdclass	Keyboard Class Driver	\Driver\kbdclass	system32\DRIVERS\kbdclass.sys	-
+0xe511b8	109	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	iteraid	ITERAID_Service_Install	N/A	\SystemRoot\system32\drivers\iteraid.sys	-
+0xe51118	108	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	iteatapi	ITEATAPI_Service_Install	N/A	\SystemRoot\system32\drivers\iteatapi.sys	-
+0xe4e2b0	107	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	iScsiPrt	iScsiPort Driver	N/A	system32\DRIVERS\msiscsi.sys	-
+0xe4e210	106	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	isapnp	PnP ISA/EISA Bus Driver	N/A	\SystemRoot\system32\drivers\isapnp.sys	-
+0xe4e170	105	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	IRENUM	IR Bus Enumerator	N/A	system32\drivers\irenum.sys	-
+0xe4e0d0	104	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	IPNAT	IP Network Address Translator	N/A	System32\drivers\ipnat.sys	-
+0xe4f450	103	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	IPMIDRV	IPMIDRV	N/A	system32\DRIVERS\IPMIDrv.sys	-
+0xe59f68	322	1204	SERVICE_AUTO_START	SERVICE_RUNNING	SERVICE_WIN32_SHARE_PROCESS	WinRM	Windows Remote Management (WS-Management)	C:\Windows\system32\svchost.exe -k NetworkService	%SystemRoot%\System32\svchost.exe -k NetworkService	%SystemRoot%\system32\WsmSvc.dll
+0xe57550	327	1024	SERVICE_AUTO_START	SERVICE_RUNNING	SERVICE_WIN32_SHARE_PROCESS	wuauserv	Windows Update	C:\Windows\system32\svchost.exe -k netsvcs	%systemroot%\system32\svchost.exe -k netsvcs	%systemroot%\system32\wuaueng.dll
+0xe57550	326	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	ws2ifsl	Winsock IFS driver	N/A	\SystemRoot\system32\drivers\ws2ifsl.sys	-
+0xe574b0	325	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_WIN32_SHARE_PROCESS	WPDBusEnum	Portable Device Enumerator Service	N/A	%SystemRoot%\system32\svchost.exe -k LocalSystemNetworkRestricted	%SystemRoot%\system32\wpdbusenum.dll
+0xe57f10	324	N/A	SERVICE_DEMAND_START	SERVICE_STOPPED	SERVICE_WIN32_OWN_PROCESS	wmiApSrv	WMI Performance Adapter	N/A	%systemroot%\system32\wbem\WmiApSrv.exe	-
+0xe57410	323	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	WmiAcpi	Microsoft Windows Management Interface for ACPI	N/A	\SystemRoot\system32\drivers\wmiacpi.sys	-
+0xe4f878	141	2620	SERVICE_AUTO_START	SERVICE_RUNNING	SERVICE_WIN32_OWN_PROCESS	MSDTC	Distributed Transaction Coordinator	C:\Windows\System32\msdtc.exe	%SystemRoot%\System32\msdtc.exe	-
+0xe4f878	140	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	msdsm	Microsoft Multi-Path Device Specific Module	N/A	\SystemRoot\system32\drivers\msdsm.sys	-
+0xe4f7e0	139	N/A	SERVICE_BOOT_START	SERVICE_RUNNING	SERVICE_KERNEL_DRIVER	msahci	msahci	\Driver\msahci	system32\drivers\msahci.sys	-
+0xe51f78	138	N/A	SERVICE_DEMAND_START	SERVICE_RUNNING	SERVICE_FILE_SYSTEM_DRIVER	mrxsmb20	SMB 2.0 MiniRedirector	\FileSystem\mrxsmb20	system32\DRIVERS\mrxsmb20.sys	-
+0xe51ed8	137	N/A	SERVICE_DEMAND_START	SERVICE_RUNNING	SERVICE_FILE_SYSTEM_DRIVER	mrxsmb10	SMB 1.x MiniRedirector	\FileSystem\mrxsmb10	system32\DRIVERS\mrxsmb10.sys	-
+0xe51e38	136	N/A	SERVICE_DEMAND_START	SERVICE_RUNNING	SERVICE_FILE_SYSTEM_DRIVER	mrxsmb	SMB MiniRedirector Wrapper and Engine	\FileSystem\mrxsmb	system32\DRIVERS\mrxsmb.sys	-
+0xe51d98	135	N/A	SERVICE_DISABLED	SERVICE_STOPPED	SERVICE_KERNEL_DRIVER	Mraid35x	Mraid35x	N/A	\SystemRoot\system32\drivers\mraid35x.sys	-
+0xe559b0	236	1108	SERVICE_DEMAND_START	SERVICE_RUNNING	SERVICE_WIN32_SHARE_PROCESS	SLUINotify	SL UI Notification Service	C:\Windows\system32\svchost.exe -k LocalService	%SystemRoot%\system32\svchost.exe -k LocalService	%SystemRoot%\system32\SLUINotify.dll
+0xe57ba8	267	3848	SERVICE_DEMAND_START	SERVICE_RUNNING	SERVICE_WIN32_OWN_PROCESS	TrustedInstaller	Windows Modules Installer	C:\Windows\servicing\TrustedInstaller.exe	%SystemRoot%\servicing\TrustedInstaller.exe	-

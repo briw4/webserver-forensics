@@ -1,0 +1,46 @@
+Volatility 3 Framework 2.28.2
+
+PID	PPID	ImageFileName	Offset(V)	Threads	Handles	SessionId	Wow64	CreateTime	ExitTime	Audit	Cmd	Path
+
+4	0	System	0x82f57910	105	504	N/A	False	2015-08-23 20:27:20.000000 UTC	N/A	-	-	-
+* 420	4	smss.exe	0x838382d0	4	28	N/A	False	2015-08-23 20:27:20.000000 UTC	N/A	\Device\HarddiskVolume1\Windows\System32\smss.exe	\SystemRoot\System32\smss.exe	\SystemRoot\System32\smss.exe
+484	472	csrss.exe	0x83912208	11	400	0	False	2015-08-23 20:27:22.000000 UTC	N/A	\Device\HarddiskVolume1\Windows\System32\csrss.exe	C:\Windows\system32\csrss.exe ObjectDirectory=\Windows SharedSection=1024,12288,512 Windows=On SubSystemType=Windows ServerDll=basesrv,1 ServerDll=winsrv:UserServerDllInitialization,3 ServerDll=winsrv:ConServerDllInitialization,2 ProfileControl=Off MaxRequestThreads=16	C:\Windows\system32\csrss.exe
+524	516	csrss.exe	0x8392d530	9	536	1	False	2015-08-23 20:27:28.000000 UTC	N/A	\Device\HarddiskVolume1\Windows\System32\csrss.exe	C:\Windows\system32\csrss.exe ObjectDirectory=\Windows SharedSection=1024,12288,512 Windows=On SubSystemType=Windows ServerDll=basesrv,1 ServerDll=winsrv:UserServerDllInitialization,3 ServerDll=winsrv:ConServerDllInitialization,2 ProfileControl=Off MaxRequestThreads=16	C:\Windows\system32\csrss.exe
+532	472	wininit.exe	0x8392c9f8	3	102	0	False	2015-08-23 20:27:28.000000 UTC	N/A	\Device\HarddiskVolume1\Windows\System32\wininit.exe	wininit.exe	C:\Windows\system32\wininit.exe
+* 608	532	services.exe	0x8393bd90	7	238	0	False	2015-08-23 20:29:06.000000 UTC	N/A	\Device\HarddiskVolume1\Windows\System32\services.exe	C:\Windows\system32\services.exe	C:\Windows\system32\services.exe
+** 1024	608	svchost.exe	0x83a0eb88	37	913	0	False	2015-08-23 10:29:53.000000 UTC	N/A	\Device\HarddiskVolume1\Windows\System32\svchost.exe	C:\Windows\system32\svchost.exe -k netsvcs	C:\Windows\system32\svchost.exe
+*** 1984	1024	taskeng.exe	0x83dca020	5	135	0	False	2015-08-23 10:30:08.000000 UTC	N/A	\Device\HarddiskVolume1\Windows\System32\taskeng.exe	taskeng.exe {6CB08E8B-D510-4679-AE0A-1A733C326820}	C:\Windows\system32\taskeng.exe
+*** 2516	1024	wuauclt.exe	0x8427c730	2	140	1	False	2015-09-02 09:01:13.000000 UTC	N/A	\Device\HarddiskVolume1\Windows\System32\wuauclt.exe	"C:\Windows\system32\wuauclt.exe"	C:\Windows\system32\wuauclt.exe
+*** 1444	1024	taskeng.exe	0x83b2b020	10	245	1	False	2015-08-23 10:30:34.000000 UTC	N/A	\Device\HarddiskVolume1\Windows\System32\taskeng.exe	taskeng.exe {D55A4A0C-25DD-4DA7-A8BE-1DCE417A0C4D}	C:\Windows\system32\taskeng.exe
+** 3848	608	TrustedInstalle	0x8324cb70	5	110	0	False	2015-09-03 10:03:06.000000 UTC	N/A	\Device\HarddiskVolume1\Windows\servicing\TrustedInstaller.exe	C:\Windows\servicing\TrustedInstaller.exe	C:\Windows\servicing\TrustedInstaller.exe
+** 1040	608	SLsvc.exe	0x83a1e020	4	75	0	False	2015-08-23 10:29:53.000000 UTC	N/A	\Device\HarddiskVolume1\Windows\System32\SLsvc.exe	C:\Windows\system32\SLsvc.exe	C:\Windows\system32\SLsvc.exe
+** 1680	608	svchost.exe	0x83af2d90	5	44	0	False	2015-08-23 10:30:05.000000 UTC	N/A	\Device\HarddiskVolume1\Windows\System32\svchost.exe	C:\Windows\System32\svchost.exe -k WerSvcGroup	C:\Windows\System32\svchost.exe
+** 1556	608	svchost.exe	0x83ae4af0	5	123	0	False	2015-08-23 10:30:05.000000 UTC	N/A	\Device\HarddiskVolume1\Windows\System32\svchost.exe	C:\Windows\system32\svchost.exe -k NetworkServiceNetworkRestricted	C:\Windows\system32\svchost.exe
+** 792	608	svchost.exe	0x839d4020	8	305	0	False	2015-08-23 20:29:45.000000 UTC	N/A	\Device\HarddiskVolume1\Windows\System32\svchost.exe	C:\Windows\system32\svchost.exe -k DcomLaunch	C:\Windows\system32\svchost.exe
+** 1176	608	svchost.exe	0x83a365d0	22	257	0	False	2015-08-23 10:29:56.000000 UTC	N/A	\Device\HarddiskVolume1\Windows\System32\svchost.exe	C:\Windows\System32\svchost.exe -k LocalSystemNetworkRestricted	C:\Windows\System32\svchost.exe
+*** 1688	1176	dwm.exe	0x83e2f168	3	77	1	False	2015-08-23 10:30:34.000000 UTC	N/A	\Device\HarddiskVolume1\Windows\System32\dwm.exe	"C:\Windows\system32\Dwm.exe"	C:\Windows\system32\Dwm.exe
+** 1568	608	svchost.exe	0x83ae6c28	3	73	0	False	2015-08-23 10:30:05.000000 UTC	N/A	\Device\HarddiskVolume1\Windows\System32\svchost.exe	C:\Windows\system32\svchost.exe -k regsvc	C:\Windows\system32\svchost.exe
+** 1204	608	svchost.exe	0x83a3e020	18	518	0	False	2015-08-23 10:29:56.000000 UTC	N/A	\Device\HarddiskVolume1\Windows\System32\svchost.exe	C:\Windows\system32\svchost.exe -k NetworkService	C:\Windows\system32\svchost.exe
+** 2620	608	msdtc.exe	0x83f8e5d0	11	165	0	False	2015-08-23 10:32:10.000000 UTC	N/A	\Device\HarddiskVolume1\Windows\System32\msdtc.exe	C:\Windows\System32\msdtc.exe	C:\Windows\System32\msdtc.exe
+** 836	608	VBoxService.exe	0x839ded90	8	115	0	False	2015-08-23 20:29:46.000000 UTC	N/A	\Device\HarddiskVolume1\Windows\System32\VBoxService.exe	system32\VBoxService.exe	C:\Windows\system32\VBoxService.exe
+** 1476	608	spoolsv.exe	0x83acad90	17	282	0	False	2015-08-23 10:30:04.000000 UTC	N/A	\Device\HarddiskVolume1\Windows\System32\spoolsv.exe	C:\Windows\System32\spoolsv.exe	C:\Windows\System32\spoolsv.exe
+** 1352	608	svchost.exe	0x838ed8c8	18	271	0	False	2015-08-23 10:29:58.000000 UTC	N/A	\Device\HarddiskVolume1\Windows\System32\svchost.exe	C:\Windows\system32\svchost.exe -k LocalServiceNoNetwork	C:\Windows\system32\svchost.exe
+** 1108	608	svchost.exe	0x83a35630	23	450	0	False	2015-08-23 10:29:54.000000 UTC	N/A	\Device\HarddiskVolume1\Windows\System32\svchost.exe	C:\Windows\system32\svchost.exe -k LocalService	C:\Windows\system32\svchost.exe
+** 984	608	svchost.exe	0x83a06020	15	306	0	False	2015-08-23 10:29:52.000000 UTC	N/A	\Device\HarddiskVolume1\Windows\System32\svchost.exe	C:\Windows\System32\svchost.exe -k LocalServiceNetworkRestricted	C:\Windows\System32\svchost.exe
+** 1512	608	svchost.exe	0x83adfd90	9	117	0	False	2015-08-23 10:30:04.000000 UTC	N/A	\Device\HarddiskVolume1\Windows\System32\svchost.exe	C:\Windows\system32\svchost.exe -k apphost	C:\Windows\system32\svchost.exe
+** 1012	608	svchost.exe	0x83a18020	6	147	0	False	2015-08-23 10:29:53.000000 UTC	N/A	\Device\HarddiskVolume1\Windows\System32\svchost.exe	C:\Windows\system32\svchost.exe -k GPSvcGroup	C:\Windows\system32\svchost.exe
+** 2424	608	svchost.exe	0x83f84d90	9	227	0	False	2015-08-23 10:31:51.000000 UTC	N/A	\Device\HarddiskVolume1\Windows\System32\svchost.exe	C:\Windows\System32\svchost.exe -k tapisrv	C:\Windows\System32\svchost.exe
+** 892	608	svchost.exe	0x839f0020	7	262	0	False	2015-08-23 10:29:52.000000 UTC	N/A	\Device\HarddiskVolume1\Windows\System32\svchost.exe	C:\Windows\system32\svchost.exe -k rpcss	C:\Windows\system32\svchost.exe
+* 628	532	lsm.exe	0x83945d90	10	166	0	False	2015-08-23 20:29:19.000000 UTC	N/A	\Device\HarddiskVolume1\Windows\System32\lsm.exe	C:\Windows\system32\lsm.exe	C:\Windows\system32\lsm.exe
+* 620	532	lsass.exe	0x83942020	19	628	0	False	2015-08-23 20:29:18.000000 UTC	N/A	\Device\HarddiskVolume1\Windows\System32\lsass.exe	C:\Windows\system32\lsass.exe	C:\Windows\system32\lsass.exe
+560	516	winlogon.exe	0x8387ed90	4	125	1	False	2015-08-23 20:27:28.000000 UTC	N/A	\Device\HarddiskVolume1\Windows\System32\winlogon.exe	winlogon.exe	C:\Windows\system32\winlogon.exe
+816	676	explorer.exe	0x83e368e0	22	756	1	False	2015-08-23 10:30:34.000000 UTC	N/A	\Device\HarddiskVolume1\Windows\explorer.exe	C:\Windows\Explorer.EXE	C:\Windows\Explorer.EXE
+* 612	816	cmd.exe	0x83e7b7f8	1	72	1	False	2015-08-23 10:30:44.000000 UTC	N/A	\Device\HarddiskVolume1\Windows\System32\cmd.exe	"C:\Windows\System32\cmd.exe" 	C:\Windows\System32\cmd.exe
+* 2120	816	FTK Imager.exe	0x83f68300	13	382	1	False	2015-09-03 10:03:37.000000 UTC	N/A	\Device\VBoxMiniRdr\Vboxsvr\101\FTK-Imager\FTK Imager.exe	"\\Vboxsvr\101\FTK-Imager\FTK Imager.exe" 	\\Vboxsvr\101\FTK-Imager\FTK Imager.exe
+* 2768	816	xampp-control.e	0x83faa020	2	119	1	False	2015-08-23 10:32:17.000000 UTC	N/A	\Device\HarddiskVolume1\xampp\xampp-control.exe	"C:\xampp\xampp-control.exe" 	C:\xampp\xampp-control.exe
+** 2856	2768	FileZillaServer	0x83fd5200	5	35	1	False	2015-08-23 10:32:25.000000 UTC	N/A	\Device\HarddiskVolume1\xampp\FileZillaFTP\FileZillaServer.exe	c:\xampp\filezillaftp\filezillaserver.exe -compat -start	c:\xampp\filezillaftp\filezillaserver.exe
+** 2796	2768	httpd.exe	0x83e4d7c0	1	92	1	False	2015-08-23 10:32:21.000000 UTC	N/A	\Device\HarddiskVolume1\xampp\apache\bin\httpd.exe	c:\xampp\apache\bin\httpd.exe	c:\xampp\apache\bin\httpd.exe
+*** 2880	2796	httpd.exe	0x83fd77a8	155	483	1	False	2015-08-23 10:32:26.000000 UTC	N/A	\Device\HarddiskVolume1\xampp\apache\bin\httpd.exe	C:\xampp\apache\bin\httpd.exe -d C:/xampp/apache	C:\xampp\apache\bin\httpd.exe
+** 2804	2768	mysqld.exe	0x83f9ec70	23	570	1	False	2015-08-23 10:32:23.000000 UTC	N/A	\Device\HarddiskVolume1\xampp\mysql\bin\mysqld.exe	"c:\xampp\mysql\bin\mysqld.exe" --defaults-file="c:\xampp\mysql\bin\my.ini" --standalone	c:\xampp\mysql\bin\mysqld.exe
+* 1972	816	cmd.exe	0x84259100	1	19	1	False	2015-09-02 09:28:30.000000 UTC	N/A	\Device\HarddiskVolume1\Windows\System32\cmd.exe	"C:\Windows\System32\cmd.exe" 	C:\Windows\System32\cmd.exe
+* 1816	816	VBoxTray.exe	0x83e652a0	8	114	1	False	2015-08-23 10:30:38.000000 UTC	N/A	\Device\HarddiskVolume1\Windows\System32\VBoxTray.exe	"C:\Windows\System32\VBoxTray.exe" 	C:\Windows\System32\VBoxTray.exe

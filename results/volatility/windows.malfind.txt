@@ -1,0 +1,34 @@
+Volatility 3 Framework 2.28.2
+
+PID	Process	Start VPN	End VPN	Tag	Protection	CommitCharge	PrivateMemory	File output	Notes	Hexdump	Disasm
+
+1024	svchost.exe	0xe60000	0xe61fff	VadS	PAGE_EXECUTE_READWRITE	2	1	Disabled	N/A	
+b0 00 eb 70 b0 01 eb 6c b0 02 eb 68 b0 03 eb 64 ...p...l...h...d
+b0 04 eb 60 b0 05 eb 5c b0 06 eb 58 b0 07 eb 54 ...`...\...X...T
+b0 08 eb 50 b0 09 eb 4c b0 0a eb 48 b0 0b eb 44 ...P...L...H...D
+b0 0c eb 40 b0 0d eb 3c b0 0e eb 38 b0 0f eb 34 ...@...<...8...4	b0 00 eb 70 b0 01 eb 6c b0 02 eb 68 b0 03 eb 64 b0 04 eb 60 b0 05 eb 5c b0 06 eb 58 b0 07 eb 54 b0 08 eb 50 b0 09 eb 4c b0 0a eb 48 b0 0b eb 44 b0 0c eb 40 b0 0d eb 3c b0 0e eb 38 b0 0f eb 34
+1108	svchost.exe	0x6c0000	0x6c1fff	VadS	PAGE_EXECUTE_READWRITE	2	1	Disabled	N/A	
+b0 00 eb 70 b0 01 eb 6c b0 02 eb 68 b0 03 eb 64 ...p...l...h...d
+b0 04 eb 60 b0 05 eb 5c b0 06 eb 58 b0 07 eb 54 ...`...\...X...T
+b0 08 eb 50 b0 09 eb 4c b0 0a eb 48 b0 0b eb 44 ...P...L...H...D
+b0 0c eb 40 b0 0d eb 3c b0 0e eb 38 b0 0f eb 34 ...@...<...8...4	b0 00 eb 70 b0 01 eb 6c b0 02 eb 68 b0 03 eb 64 b0 04 eb 60 b0 05 eb 5c b0 06 eb 58 b0 07 eb 54 b0 08 eb 50 b0 09 eb 4c b0 0a eb 48 b0 0b eb 44 b0 0c eb 40 b0 0d eb 3c b0 0e eb 38 b0 0f eb 34
+816	explorer.exe	0x9d0000	0x9d0fff	VadS	PAGE_EXECUTE_READWRITE	1	1	Disabled	N/A	
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ................
+00 00 9d 00 00 00 00 00 00 00 00 00 00 00 00 00 ................
+10 00 9d 00 00 00 00 00 00 00 00 00 00 00 00 00 ................
+20 00 9d 00 00 00 00 00 00 00 00 00 00 00 00 00  ...............	00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 9d 00 00 00 00 00 00 00 00 00 00 00 00 00 10 00 9d 00 00 00 00 00 00 00 00 00 00 00 00 00 20 00 9d 00 00 00 00 00 00 00 00 00 00 00 00 00
+816	explorer.exe	0x1f10000	0x1f11fff	VadS	PAGE_EXECUTE_READWRITE	2	1	Disabled	N/A	
+b0 00 eb 70 b0 01 eb 6c b0 02 eb 68 b0 03 eb 64 ...p...l...h...d
+b0 04 eb 60 b0 05 eb 5c b0 06 eb 58 b0 07 eb 54 ...`...\...X...T
+b0 08 eb 50 b0 09 eb 4c b0 0a eb 48 b0 0b eb 44 ...P...L...H...D
+b0 0c eb 40 b0 0d eb 3c b0 0e eb 38 b0 0f eb 34 ...@...<...8...4	b0 00 eb 70 b0 01 eb 6c b0 02 eb 68 b0 03 eb 64 b0 04 eb 60 b0 05 eb 5c b0 06 eb 58 b0 07 eb 54 b0 08 eb 50 b0 09 eb 4c b0 0a eb 48 b0 0b eb 44 b0 0c eb 40 b0 0d eb 3c b0 0e eb 38 b0 0f eb 34
+2768	xampp-control.e	0x280000	0x280fff	VadS	PAGE_EXECUTE_READWRITE	1	1	Disabled	N/A	
+00 00 00 00 59 e9 0a 7b 1d 00 e8 f5 ff ff ff 00 ....Y..{........
+00 00 00 00 00 00 00 e8 e8 ff ff ff 0a 00 28 00 ..............(.
+00 00 00 00 e8 db ff ff ff 17 00 28 00 00 00 00 ...........(....
+00 e8 ce ff ff ff 24 00 28 00 00 00 00 00 e8 c1 ......$.(.......	00 00 00 00 59 e9 0a 7b 1d 00 e8 f5 ff ff ff 00 00 00 00 00 00 00 00 e8 e8 ff ff ff 0a 00 28 00 00 00 00 00 e8 db ff ff ff 17 00 28 00 00 00 00 00 e8 ce ff ff ff 24 00 28 00 00 00 00 00 e8 c1
+2120	FTK Imager.exe	0x4f40000	0x4f41fff	VadS	PAGE_EXECUTE_READWRITE	2	1	Disabled	N/A	
+b0 00 eb 70 b0 01 eb 6c b0 02 eb 68 b0 03 eb 64 ...p...l...h...d
+b0 04 eb 60 b0 05 eb 5c b0 06 eb 58 b0 07 eb 54 ...`...\...X...T
+b0 08 eb 50 b0 09 eb 4c b0 0a eb 48 b0 0b eb 44 ...P...L...H...D
+b0 0c eb 40 b0 0d eb 3c b0 0e eb 38 b0 0f eb 34 ...@...<...8...4	b0 00 eb 70 b0 01 eb 6c b0 02 eb 68 b0 03 eb 64 b0 04 eb 60 b0 05 eb 5c b0 06 eb 58 b0 07 eb 54 b0 08 eb 50 b0 09 eb 4c b0 0a eb 48 b0 0b eb 44 b0 0c eb 40 b0 0d eb 3c b0 0e eb 38 b0 0f eb 34

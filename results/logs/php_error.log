@@ -1,0 +1,64 @@
+[02-Sep-2015 10:35:58 Europe/Berlin] PHP Warning:  define() expects at least 2 parameters, 1 given in C:\xampp\htdocs\DVWA\dvwa\includes\dvwaPage.inc.php on line 5
+[02-Sep-2015 10:35:58 Europe/Berlin] PHP Warning:  define() expects at least 2 parameters, 1 given in C:\xampp\htdocs\DVWA\dvwa\includes\dvwaPhpIds.inc.php on line 4
+[02-Sep-2015 10:35:58 Europe/Berlin] PHP Notice:  Undefined variable: _DVWA in C:\xampp\htdocs\DVWA\dvwa\includes\DBMS\MySQL.php on line 15
+[02-Sep-2015 10:35:58 Europe/Berlin] PHP Notice:  Undefined variable: DBMS in C:\xampp\htdocs\DVWA\dvwa\includes\DBMS\DBMS.php on line 11
+[02-Sep-2015 10:35:58 Europe/Berlin] PHP Notice:  Undefined variable: DBMS in C:\xampp\htdocs\DVWA\dvwa\includes\DBMS\DBMS.php on line 35
+[02-Sep-2015 10:35:58 Europe/Berlin] PHP Fatal error:  Call to undefined function dvwaMessagePush() in C:\xampp\htdocs\DVWA\dvwa\includes\DBMS\MySQL.php on line 17
+[02-Sep-2015 10:35:58 Europe/Berlin] PHP Notice:  Use of undefined constant DVWA_WEB_PAGE_TO_ROOT - assumed 'DVWA_WEB_PAGE_TO_ROOT' in C:\xampp\htdocs\DVWA\dvwa\includes\DBMS\DBMS.php on line 66
+[02-Sep-2015 10:35:58 Europe/Berlin] PHP Notice:  Use of undefined constant DVWA_WEB_PAGE_TO_ROOT - assumed 'DVWA_WEB_PAGE_TO_ROOT' in C:\xampp\htdocs\DVWA\dvwa\includes\DBMS\DBMS.php on line 68
+[02-Sep-2015 10:43:29 Europe/Berlin] PHP Warning:  file_get_contents(README.txt): failed to open stream: No such file or directory in C:\xampp\htdocs\DVWA\instructions.php on line 25
+[02-Sep-2015 10:43:29 Europe/Berlin] PHP Notice:  Undefined index: page in C:\xampp\htdocs\DVWA\vulnerabilities\fi\source\high.php on line 3
+[02-Sep-2015 10:43:29 Europe/Berlin] PHP Notice:  Undefined index: page in C:\xampp\htdocs\DVWA\vulnerabilities\fi\source\high.php on line 3
+[02-Sep-2015 10:43:30 Europe/Berlin] PHP Notice:  Undefined index: page in C:\xampp\htdocs\DVWA\vulnerabilities\fi\source\high.php on line 3
+[02-Sep-2015 10:43:30 Europe/Berlin] PHP Notice:  Undefined index: id in C:\xampp\htdocs\DVWA\vulnerabilities\view_help.php on line 11
+[02-Sep-2015 10:43:30 Europe/Berlin] PHP Notice:  Undefined index: security in C:\xampp\htdocs\DVWA\vulnerabilities\view_help.php on line 12
+[02-Sep-2015 10:43:30 Europe/Berlin] PHP Warning:  file_get_contents(../vulnerabilities//help/help.php): failed to open stream: No such file or directory in C:\xampp\htdocs\DVWA\vulnerabilities\view_help.php on line 14
+[02-Sep-2015 10:43:30 Europe/Berlin] PHP Notice:  Undefined index: id in C:\xampp\htdocs\DVWA\vulnerabilities\view_source.php on line 11
+[02-Sep-2015 10:43:30 Europe/Berlin] PHP Notice:  Undefined index: security in C:\xampp\htdocs\DVWA\vulnerabilities\view_source.php on line 12
+[02-Sep-2015 10:43:30 Europe/Berlin] PHP Notice:  Undefined index: id in C:\xampp\htdocs\DVWA\vulnerabilities\view_source_all.php on line 10
+[02-Sep-2015 10:43:30 Europe/Berlin] PHP Notice:  Undefined variable: vuln in C:\xampp\htdocs\DVWA\vulnerabilities\view_source_all.php on line 57
+[02-Sep-2015 10:43:30 Europe/Berlin] PHP Notice:  Undefined variable: vuln in C:\xampp\htdocs\DVWA\vulnerabilities\view_source_all.php on line 61
+[02-Sep-2015 10:43:30 Europe/Berlin] PHP Notice:  Undefined variable: vuln in C:\xampp\htdocs\DVWA\vulnerabilities\view_source_all.php on line 71
+[02-Sep-2015 10:43:30 Europe/Berlin] PHP Notice:  Undefined variable: vuln in C:\xampp\htdocs\DVWA\vulnerabilities\view_source_all.php on line 81
+[02-Sep-2015 10:43:46 Europe/Berlin] PHP Notice:  Undefined index: recaptcha_challenge_field in C:\xampp\htdocs\DVWA\vulnerabilities\captcha\source\high.php on line 18
+[02-Sep-2015 10:43:46 Europe/Berlin] PHP Notice:  Undefined index: recaptcha_challenge_field in C:\xampp\htdocs\DVWA\vulnerabilities\captcha\source\high.php on line 18
+[02-Sep-2015 10:44:35 Europe/Berlin] PHP Notice:  Undefined index: mtxMessage in C:\xampp\htdocs\DVWA\vulnerabilities\xss_s\source\high.php on line 6
+[02-Sep-2015 10:44:35 Europe/Berlin] PHP Notice:  Undefined index: mtxMessage in C:\xampp\htdocs\DVWA\vulnerabilities\xss_s\source\high.php on line 6
+[02-Sep-2015 10:44:35 Europe/Berlin] PHP Notice:  Use of undefined constant w - assumed 'w' in C:\xampp\htdocs\DVWA\dvwa\includes\dvwaPhpIds.inc.php on line 46
+[02-Sep-2015 11:34:52 Europe/Berlin] PHP Warning:  include(../../../../../../xampp/phpmyadmin/config.inc): failed to open stream: No such file or directory in C:\xampp\htdocs\DVWA\vulnerabilities\fi\index.php on line 35
+[02-Sep-2015 11:34:52 Europe/Berlin] PHP Warning:  include(): Failed opening '../../../../../../xampp/phpmyadmin/config.inc' for inclusion (include_path='.;C:\xampp\php\PEAR;../../external/phpids/0.6/lib/') in C:\xampp\htdocs\DVWA\vulnerabilities\fi\index.php on line 35
+[02-Sep-2015 11:35:36 Europe/Berlin] PHP Warning:  include(../../../../../../xampp/phpMyAdmin/config.inc): failed to open stream: No such file or directory in C:\xampp\htdocs\DVWA\vulnerabilities\fi\index.php on line 35
+[02-Sep-2015 11:35:36 Europe/Berlin] PHP Warning:  include(): Failed opening '../../../../../../xampp/phpMyAdmin/config.inc' for inclusion (include_path='.;C:\xampp\php\PEAR;../../external/phpids/0.6/lib/') in C:\xampp\htdocs\DVWA\vulnerabilities\fi\index.php on line 35
+[02-Sep-2015 11:35:49 Europe/Berlin] PHP Warning:  include(../../../../../../../../xampp/phpMyAdmin/config.inc): failed to open stream: No such file or directory in C:\xampp\htdocs\DVWA\vulnerabilities\fi\index.php on line 35
+[02-Sep-2015 11:35:49 Europe/Berlin] PHP Warning:  include(): Failed opening '../../../../../../../../xampp/phpMyAdmin/config.inc' for inclusion (include_path='.;C:\xampp\php\PEAR;../../external/phpids/0.6/lib/') in C:\xampp\htdocs\DVWA\vulnerabilities\fi\index.php on line 35
+[02-Sep-2015 11:36:21 Europe/Berlin] PHP Warning:  include(../../../../../../../../xampp/phpMyAdmin/config.inc): failed to open stream: No such file or directory in C:\xampp\htdocs\DVWA\vulnerabilities\fi\index.php on line 35
+[02-Sep-2015 11:36:21 Europe/Berlin] PHP Warning:  include(): Failed opening '../../../../../../../../xampp/phpMyAdmin/config.inc' for inclusion (include_path='.;C:\xampp\php\PEAR;../../external/phpids/0.6/lib/') in C:\xampp\htdocs\DVWA\vulnerabilities\fi\index.php on line 35
+[02-Sep-2015 11:36:27 Europe/Berlin] PHP Warning:  include(../../../../../../../../index): failed to open stream: No such file or directory in C:\xampp\htdocs\DVWA\vulnerabilities\fi\index.php on line 35
+[02-Sep-2015 11:36:27 Europe/Berlin] PHP Warning:  include(): Failed opening '../../../../../../../../index' for inclusion (include_path='.;C:\xampp\php\PEAR;../../external/phpids/0.6/lib/') in C:\xampp\htdocs\DVWA\vulnerabilities\fi\index.php on line 35
+[02-Sep-2015 11:36:39 Europe/Berlin] PHP Warning:  include(C:\Users): failed to open stream: Permission denied in C:\xampp\htdocs\DVWA\vulnerabilities\fi\index.php on line 35
+[02-Sep-2015 11:36:39 Europe/Berlin] PHP Warning:  include(): Failed opening '../../../../../../../../users' for inclusion (include_path='.;C:\xampp\php\PEAR;../../external/phpids/0.6/lib/') in C:\xampp\htdocs\DVWA\vulnerabilities\fi\index.php on line 35
+[02-Sep-2015 11:36:59 Europe/Berlin] PHP Warning:  include(C:\xampp): failed to open stream: Permission denied in C:\xampp\htdocs\DVWA\vulnerabilities\fi\index.php on line 35
+[02-Sep-2015 11:36:59 Europe/Berlin] PHP Warning:  include(): Failed opening '../../../../../../../../xampp/' for inclusion (include_path='.;C:\xampp\php\PEAR;../../external/phpids/0.6/lib/') in C:\xampp\htdocs\DVWA\vulnerabilities\fi\index.php on line 35
+[02-Sep-2015 11:37:18 Europe/Berlin] PHP Warning:  include(../../../../../../../../xampp/readme_en): failed to open stream: No such file or directory in C:\xampp\htdocs\DVWA\vulnerabilities\fi\index.php on line 35
+[02-Sep-2015 11:37:18 Europe/Berlin] PHP Warning:  include(): Failed opening '../../../../../../../../xampp/readme_en' for inclusion (include_path='.;C:\xampp\php\PEAR;../../external/phpids/0.6/lib/') in C:\xampp\htdocs\DVWA\vulnerabilities\fi\index.php on line 35
+[02-Sep-2015 11:37:21 Europe/Berlin] PHP Warning:  Cannot modify header information - headers already sent by (output started at C:\xampp\readme_en.txt:167) in C:\xampp\htdocs\DVWA\dvwa\includes\dvwaPage.inc.php on line 331
+[02-Sep-2015 11:37:21 Europe/Berlin] PHP Warning:  Cannot modify header information - headers already sent by (output started at C:\xampp\readme_en.txt:167) in C:\xampp\htdocs\DVWA\dvwa\includes\dvwaPage.inc.php on line 332
+[02-Sep-2015 11:37:21 Europe/Berlin] PHP Warning:  Cannot modify header information - headers already sent by (output started at C:\xampp\readme_en.txt:167) in C:\xampp\htdocs\DVWA\dvwa\includes\dvwaPage.inc.php on line 333
+[02-Sep-2015 11:37:40 Europe/Berlin] PHP Warning:  include(../../../../../../../../xampp/phpMyAdmin/config.inc.txt): failed to open stream: No such file or directory in C:\xampp\htdocs\DVWA\vulnerabilities\fi\index.php on line 35
+[02-Sep-2015 11:37:40 Europe/Berlin] PHP Warning:  include(): Failed opening '../../../../../../../../xampp/phpMyAdmin/config.inc.txt' for inclusion (include_path='.;C:\xampp\php\PEAR;../../external/phpids/0.6/lib/') in C:\xampp\htdocs\DVWA\vulnerabilities\fi\index.php on line 35
+[02-Sep-2015 11:38:04 Europe/Berlin] PHP Warning:  Cannot modify header information - headers already sent by (output started at C:\xampp\phpMyAdmin\ChangeLog:350) in C:\xampp\htdocs\DVWA\dvwa\includes\dvwaPage.inc.php on line 331
+[02-Sep-2015 11:38:04 Europe/Berlin] PHP Warning:  Cannot modify header information - headers already sent by (output started at C:\xampp\phpMyAdmin\ChangeLog:350) in C:\xampp\htdocs\DVWA\dvwa\includes\dvwaPage.inc.php on line 332
+[02-Sep-2015 11:38:04 Europe/Berlin] PHP Warning:  Cannot modify header information - headers already sent by (output started at C:\xampp\phpMyAdmin\ChangeLog:350) in C:\xampp\htdocs\DVWA\dvwa\includes\dvwaPage.inc.php on line 333
+[02-Sep-2015 11:38:28 Europe/Berlin] PHP Warning:  include(../../../../../../../../xampp/phpMyAdmin/config.inc): failed to open stream: No such file or directory in C:\xampp\htdocs\DVWA\vulnerabilities\fi\index.php on line 35
+[02-Sep-2015 11:38:28 Europe/Berlin] PHP Warning:  include(): Failed opening '../../../../../../../../xampp/phpMyAdmin/config.inc' for inclusion (include_path='.;C:\xampp\php\PEAR;../../external/phpids/0.6/lib/') in C:\xampp\htdocs\DVWA\vulnerabilities\fi\index.php on line 35
+[02-Sep-2015 11:42:21 Europe/Berlin] PHP Warning:  include(../../../../../../../../abc.txt): failed to open stream: No such file or directory in C:\xampp\htdocs\DVWA\vulnerabilities\fi\index.php on line 35
+[02-Sep-2015 11:42:21 Europe/Berlin] PHP Warning:  include(): Failed opening '../../../../../../../../abc.txt' for inclusion (include_path='.;C:\xampp\php\PEAR;../../external/phpids/0.6/lib/') in C:\xampp\htdocs\DVWA\vulnerabilities\fi\index.php on line 35
+[02-Sep-2015 13:25:52 Europe/Berlin] PHP Warning:  mysql_numrows() expects parameter 1 to be resource, boolean given in C:\xampp\htdocs\DVWA\vulnerabilities\sqli\source\low.php on line 12
+[03-Sep-2015 08:52:24 Europe/Berlin] PHP Warning:  mysql_numrows() expects parameter 1 to be resource, boolean given in C:\xampp\htdocs\DVWA\vulnerabilities\sqli\source\low.php on line 12
+[03-Sep-2015 09:15:58 Europe/Berlin] PHP Notice:  Undefined index: cmd in C:\xampp\htdocs\DVWA\hackable\uploads\phpshell.php on line 2
+[03-Sep-2015 09:15:58 Europe/Berlin] PHP Warning:  system(): Cannot execute a blank command in C:\xampp\htdocs\DVWA\hackable\uploads\phpshell.php on line 2
+[03-Sep-2015 09:16:03 Europe/Berlin] PHP Notice:  Undefined index: cmd in C:\xampp\htdocs\DVWA\hackable\uploads\phpshell.php on line 2
+[03-Sep-2015 09:16:03 Europe/Berlin] PHP Warning:  system(): Cannot execute a blank command in C:\xampp\htdocs\DVWA\hackable\uploads\phpshell.php on line 2
+[03-Sep-2015 09:18:58 Europe/Berlin] PHP Notice:  Undefined index: cmd in C:\xampp\htdocs\DVWA\hackable\uploads\phpshell.php on line 2
+[03-Sep-2015 09:18:58 Europe/Berlin] PHP Warning:  system(): Cannot execute a blank command in C:\xampp\htdocs\DVWA\hackable\uploads\phpshell.php on line 2
+[03-Sep-2015 09:19:32 Europe/Berlin] PHP Parse error:  syntax error, unexpected '}' in C:\xampp\htdocs\DVWA\c99.php on line 2565
