@@ -40,7 +40,26 @@ was also acting directly on the server console. That person is not identified.
 | incident-mem.raw | 1 073 676 288 | d7d9964aa534d4c28286d9785b57db67 |
 
 The hashes were checked at the start and at the end of the analysis. They match the reference values in
-[evidence/hashes.txt](evidence/hashes.txt). The images themselves are not in this repository.
+[evidence/hashes.txt](evidence/hashes.txt).
+
+### Download
+
+The images are too large for the repository. They are attached to the
+[evidence release](https://github.com/briw4/dfir-compromised-web-server/releases/tag/evidence)
+as one 7z archive with no password:
+
+| Archive | Size in bytes | SHA-256 |
+|---------|---------------|---------|
+| websrv01-evidence.7z | 1 489 720 088 | d3b8b914d94cb591deaeb2e99f0261dac933f71d6a01102459ecadd49ef53801 |
+
+The archive holds incident-disk.raw, incident-mem.raw and hashes.txt. Check and extract it:
+
+```
+sha256sum -c evidence/archive.sha256
+7z x websrv01-evidence.7z
+```
+
+After extraction, the images must match [evidence/hashes.txt](evidence/hashes.txt).
 
 ## System
 
@@ -93,7 +112,7 @@ The full list is in [section 12](12-iocs-recommendations). The YARA rules are in
 ```
 01- to 12-         one folder per section: README.md, screenshots in captures/, drawings in diagrams/
 diagrams/          overview drawings, Excalidraw sources and SVG
-evidence/          reference hashes of the evidence
+evidence/          reference hashes of the evidence and SHA-256 of the 7z archive
 commands/          every command run during the investigation, in order
 iocs/              YARA rules
 scripts/           usn_ram.sh: finds USN records of given file names in the memory dump
