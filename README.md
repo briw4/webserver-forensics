@@ -6,7 +6,7 @@ Forensic analysis of a compromised Windows web server, from a disk image and a m
 Each section below has its own README with the commands, the screenshots and the result of each step.
 
 The disk image and the memory dump are in the
-[evidence release](https://github.com/briw4/dfir-compromised-web-server/releases/tag/evidence).
+[evidence release](https://github.com/briw4/webserver-forensics/releases/tag/evidence).
 See [Download](#download) to check and extract them.
 
 ## Sections
@@ -49,7 +49,7 @@ The hashes were checked at the start and at the end of the analysis. They match 
 ### Download
 
 The images are too large for the repository. They are attached to the
-[evidence release](https://github.com/briw4/dfir-compromised-web-server/releases/tag/evidence)
+[evidence release](https://github.com/briw4/webserver-forensics/releases/tag/evidence)
 as one 7z archive with no password:
 
 | Archive | Size in bytes | SHA-256 |
