@@ -1,11 +1,9 @@
-==========================================
-
 incident-disk.raw (disk image, raw/dd, NTFS)
-  taille   = 26843545600
+  size     = 26843545600
   md5sum   = fb4b8c1f9cf5217612b67a0168589448
   sha256sum= be538881f0a91609efc63666ef8475bdba4c3819866ea468dc09b8a65de3900a
 
 incident-mem.raw (memory dump)
-  taille   = 1073676288
+  size     = 1073676288
   md5sum   = d7d9964aa534d4c28286d9785b57db67
   sha256sum= 40f337bda1e23bd868644963065f85da027ecafe82306fa409e8874b8c45f534
