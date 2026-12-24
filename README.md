@@ -5,6 +5,10 @@
 Forensic analysis of a compromised Windows web server, from a disk image and a memory dump.
 Each section below has its own README with the commands, the screenshots and the result of each step.
 
+The disk image and the memory dump are in the
+[evidence release](https://github.com/briw4/dfir-compromised-web-server/releases/tag/evidence).
+See [Download](#download) to check and extract them.
+
 ## Sections
 
 1. [Evidence and integrity](01-evidence)
